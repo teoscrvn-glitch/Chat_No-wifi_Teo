@@ -43,9 +43,9 @@
   leaves its own Wi-Fi network (and internet) for the length of a Wi-Fi-carried call. Owner: allowed, opt-in only (off by
   default), and Settings says so plainly. The development laptop keeps its Wi-Fi on, so no Windows Wi-Fi device checks
   run on it.
-- **Microsoft Store publisher (2026-11-06, "as you recommend for all"; Q-STORE-PUBLISHER):** MeshLive is published
-  from a separate Partner Center account (or a changed publisher display name) under the MeshLive project name, so the
-  owner's real name is not on the listing; reserve "MeshLive" only after that.
+- **Microsoft Store publisher (2026-11-06, "as you recommend for all"; Q-STORE-PUBLISHER):** Téo Studio is published
+  from a separate Partner Center account (or a changed publisher display name) under the Téo Studio project name, so the
+  owner's real name is not on the listing; reserve "Téo Studio" only after that.
 - **Stream join gate (2026-11-06, "as you recommend for all"; Q-STARTUP-GATE):** the 3 s join gate measures
   selection-to-first-surface; launch-to-surface (cold start plus browsing, median 1,713 ms of the old figure) is
   reported separately with its own budget (about 5 s).

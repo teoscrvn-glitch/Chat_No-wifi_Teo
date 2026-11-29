@@ -396,7 +396,7 @@ internal class GpuScaleCapture private constructor(
                                 "streams=${listOfNotNull("preview".takeIf { previewSurface != null }, "gl").joinToString("+")} | " +
                                 "rebuildMode=$rebuildMode | aeRange=${targetFpsRange ?: "default"} | requestedFps=${request.fps}",
                         )
-                        val text = targetFpsRange?.let { "camera ${it.lower}–${it.upper} FPS" } ?: "camera default FPS"
+                        val text = targetFpsRange?.let { "camera ${it.lower}–${it.upper} FPS" } ?: "FPS mặc định của camera"
                         val described = "$text, GPU scale ladder capture ${capture.width}×${capture.height}"
                         cameraFpsText = described
                         currentListener()?.onConfigured(described)

@@ -59,15 +59,15 @@ class MessagingV2AttachActivity : ComponentActivity() {
         val prefix = intent.getStringExtra("peer")?.lowercase()
         peer = node?.contacts?.accepted()?.singleOrNull { prefix != null && it.nodeId.toString().startsWith(prefix) }
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(24, 24, 24, 24) }
-        status = TextView(this).apply { text = if (peer == null || engine == null) "No accepted contact for this prefix" else "Contact ${peer!!.nodeId.toString().take(12)}" }
-        originalBox = CheckBox(this).apply { text = "Original (photos keep their pixels; JPEG metadata removed)" }
+        status = TextView(this).apply { text = if (peer == null || engine == null) "Không có liên hệ được chấp nhận cho ID này" else "Liên hệ ${peer!!.nodeId.toString().take(12)}" }
+        originalBox = CheckBox(this).apply { text = "Bản gốc (giữ nguyên điểm ảnh; đã xóa metadata JPEG)" }
         val buttons = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         buttons.addView(Button(this).apply {
-            text = "Photo or video"
+            text = "Ảnh hoặc video"
             setOnClickListener { pickMedia.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageAndVideo)) }
         })
         buttons.addView(Button(this).apply {
-            text = "File"
+            text = "Tệp"
             setOnClickListener { pickFile.launch(arrayOf("*/*")) }
         })
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
@@ -143,12 +143,12 @@ class MessagingV2AttachActivity : ComponentActivity() {
         })
         val buttons = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         fun add(label: String, action: () -> Unit) = buttons.addView(Button(this).apply { text = label; setOnClickListener { action() } })
-        if (attachment.state == FileState.AWAITING_APPROVAL) add("Download") { runCatching { engine.approveDownload(message.id) } }
-        if (attachment.state == FileState.DOWNLOADING) add("Cancel") { engine.cancelDownload(message.id) }
+        if (attachment.state == FileState.AWAITING_APPROVAL) add("Tải xuống") { runCatching { engine.approveDownload(message.id) } }
+        if (attachment.state == FileState.DOWNLOADING) add("Hủy") { engine.cancelDownload(message.id) }
         if (actions != null) {
-            if (actions.canOpen) add("Open") { open(message, attachment, vaultId!!) }
-            add(if (actions.saveWarning == WarnLevel.NONE) "Save" else "Save (warning)") { askSave(message, actions.saveWarning) }
-            if (actions.canPreview) add("Show") { show(vaultId!!) }
+            if (actions.canOpen) add("Mở") { open(message, attachment, vaultId!!) }
+            add(if (actions.saveWarning == WarnLevel.NONE) "Lưu" else "Lưu (cảnh báo)") { askSave(message, actions.saveWarning) }
+            if (actions.canPreview) add("Xem") { show(vaultId!!) }
         }
         layout.addView(buttons)
         return layout
@@ -176,9 +176,9 @@ class MessagingV2AttachActivity : ComponentActivity() {
             saveFile.launch(SaveName.suggest(attachment.name, sniff))
         }
         if (warn == WarnLevel.NONE) return go()
-        val text = if (warn == WarnLevel.DANGEROUS) "This file can install or run code. Messages never open it. Save it only if you know and trust the sender."
-        else "This kind of file is not opened from Messages. Save it only if you expect it."
-        AlertDialog.Builder(this).setMessage(text).setPositiveButton("Save anyway") { _, _ -> go() }.setNegativeButton("Cancel", null).show()
+        val text = if (warn == WarnLevel.DANGEROUS) "Tệp này có thể cài đặt hoặc chạy mã. Tin nhắn không tự mở tệp. Chỉ lưu nếu bạn biết và tin tưởng người gửi."
+        else "Tin nhắn không mở trực tiếp loại tệp này. Chỉ lưu nếu bạn đang mong đợi tệp đó."
+        AlertDialog.Builder(this).setMessage(text).setPositiveButton("Vẫn lưu") { _, _ -> go() }.setNegativeButton("Hủy", null).show()
     }
 
     private fun save(uri: Uri) {

@@ -5,7 +5,7 @@
 **Why.** Some phones have no usable VP9 encoder at all, not even Android's software one:
 - The A15s (MediaTek MT6765, Android 10) has only a hardware H.264 encoder. Its vendor codec list disables Android's software VP9 encoder (`c2.android.vp9.encoder ... enabled="false"`), so today it can send only software AV1 (libaom, which needs its fastest presets there) or, with Design HC on, hardware H.264.
 - Where Android's software VP9 encoder exists it is slow: the ASUS declares 20 FPS for it at 720p, and it has no real-time speed control.
-- libvpx is the reference VP9 encoder, has a real-time mode with NEON kernels, and VP9 is decoded by every MeshLive platform without an add-on (Design HC, "Decode coverage"). Its output is standard VP9, so nothing on the wire changes.
+- libvpx is the reference VP9 encoder, has a real-time mode with NEON kernels, and VP9 is decoded by every Téo Studio platform without an add-on (Design HC, "Decode coverage"). Its output is standard VP9, so nothing on the wire changes.
 
 **What is built.**
 - Source: libvpx v1.17.0, the commit of the release tag `v1.17.0`, fetched and verified like libaom (commit plus a SHA-256 manifest of the committed tree, checked before the build uses it). Licence BSD-3-Clause plus the WebM project's additional IP rights grant (`PATENTS`), both in THIRD_PARTY_NOTICES and the app's licence assets.

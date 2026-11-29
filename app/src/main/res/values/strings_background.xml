@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Onboarding step "keep helping in the background" and the same offer from Settings / an always-on role. -->
-    <string name="onboarding_bg_title">Keep helping in the background</string>
-    <string name="onboarding_bg_intro">A phone in a mesh only helps while it keeps running. To pass a call or a livestream along with the screen off, Android has to let this app keep working in the background.</string>
-    <string name="onboarding_bg_cost_title">What it costs</string>
-    <string name="onboarding_bg_cost_text">The app uses more battery while a call, a livestream or a relay is on. When none of them is on, it does nothing in the background.</string>
-    <string name="onboarding_bg_warning_title">Battery and temperature</string>
-    <string name="onboarding_bg_warning_text">Passing calls and livestreams along uses extra battery and may warm your phone. You can change background access in Android\'s battery settings.</string>
-    <string name="onboarding_bg_allow">Allow background running</string>
-    <string name="onboarding_bg_skip">Not now</string>
-    <string name="onboarding_bg_done">Continue</string>
-    <string name="onboarding_bg_allowed">Allowed. This phone can keep helping in the background.</string>
-    <string name="onboarding_bg_declined">Not allowed. You can allow it later from Settings.</string>
-    <string name="battery_exemption_dialog_title">Allow background running?</string>
-    <string name="battery_exemption_dialog_text">To keep passing calls and video along with the screen off, Android has to let this app run in the background. It uses more battery while a call, a live video or a relay is on. You can undo it in Android\'s battery settings.</string>
-    <string name="battery_exemption_dialog_allow">Continue</string>
-    <string name="battery_exemption_dialog_skip">Not now</string>
+    <string name="onboarding_bg_title">Tiếp tục hỗ trợ khi chạy nền</string>
+    <string name="onboarding_bg_intro">Điện thoại trong mạng lưới chỉ hỗ trợ thiết bị khác khi ứng dụng tiếp tục chạy. Để chuyển tiếp cuộc gọi hoặc buổi phát trực tiếp khi màn hình tắt, Android phải cho phép ứng dụng hoạt động trong nền.</string>
+    <string name="onboarding_bg_cost_title">Mức tiêu thụ</string>
+    <string name="onboarding_bg_cost_text">Ứng dụng dùng nhiều pin hơn khi có cuộc gọi, phát trực tiếp hoặc chuyển tiếp. Khi không có tính năng nào hoạt động, ứng dụng không làm gì trong nền.</string>
+    <string name="onboarding_bg_warning_title">Pin và nhiệt độ</string>
+    <string name="onboarding_bg_warning_text">Chuyển tiếp cuộc gọi và buổi phát trực tiếp tiêu thụ thêm pin và có thể làm điện thoại nóng lên. Bạn có thể thay đổi quyền chạy nền trong cài đặt pin Android.</string>
+    <string name="onboarding_bg_allow">Cho phép chạy nền</string>
+    <string name="onboarding_bg_skip">Để sau</string>
+    <string name="onboarding_bg_done">Tiếp tục</string>
+    <string name="onboarding_bg_allowed">Đã cho phép. Điện thoại này có thể tiếp tục hỗ trợ khi chạy nền.</string>
+    <string name="onboarding_bg_declined">Chưa cho phép. Bạn có thể bật sau trong Cài đặt.</string>
+    <string name="battery_exemption_dialog_title">Cho phép chạy nền?</string>
+    <string name="battery_exemption_dialog_text">Để tiếp tục chuyển tiếp cuộc gọi và video khi màn hình tắt, Android phải cho phép ứng dụng chạy nền. Ứng dụng dùng nhiều pin hơn khi có cuộc gọi, video trực tiếp hoặc chuyển tiếp. Bạn có thể hoàn tác trong cài đặt pin Android.</string>
+    <string name="battery_exemption_dialog_allow">Tiếp tục</string>
+    <string name="battery_exemption_dialog_skip">Để sau</string>
 </resources>

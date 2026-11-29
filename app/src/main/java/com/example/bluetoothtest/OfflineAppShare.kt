@@ -274,8 +274,8 @@ li{margin-bottom:8px}
 <p>File SHA-256:<br><code>${e(info.apkSha256)}</code></p>
 <p>Signing certificate SHA-256:<br>$certs</p>
 <p>${e(keyNote)} After installing, About in the app shows the signing certificate; it must match the one above.</p>
-<p>This page is written by the phone that shares it, so it can say anything. Compare the certificate above with the one on the project page (github.com/MeshLive/meshlive-android) before you install.</p>
-<p><b>Already have MeshLive?</b> Do not open the file from here. In MeshLive open Settings &gt; About and updates &gt; Check now and tap Choose the file (if you installed it from an app store, update it there instead): MeshLive checks it first. If Android offers to Install a new app instead of Update, cancel.</p>
+<p>This page is written by the phone that shares it, so it can say anything. Compare the certificate above with the one on the project page (github.com/Téo Studio/meshlive-android) before you install.</p>
+<p><b>Already have Téo Studio?</b> Do not open the file from here. In Téo Studio open Settings &gt; About and updates &gt; Check now and tap Choose the file (if you installed it from an app store, update it there instead): Téo Studio checks it first. If Android offers to Install a new app instead of Update, cancel.</p>
 </body></html>
 """
     }

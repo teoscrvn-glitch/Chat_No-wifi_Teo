@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Step-by-step first run (2026-10-17 redesign): one idea per screen, plain words. -->
 <resources>
-    <string name="ob_next">Next</string>
-    <string name="ob_skip">Skip</string>
-    <string name="ob_not_now">Not now</string>
-    <string name="ob_start">Start</string>
-    <string name="ob_allow">Allow</string>
-    <string name="ob_page_of">Step %1$d of %2$d</string>
+    <string name="ob_next">Tiếp theo</string>
+    <string name="ob_skip">Bỏ qua</string>
+    <string name="ob_not_now">Để sau</string>
+    <string name="ob_start">Bắt đầu</string>
+    <string name="ob_allow">Cho phép</string>
+    <string name="ob_page_of">Bước %1$d/%2$d</string>
 
-    <string name="ob_welcome_title">Call and go live with people nearby</string>
-    <string name="ob_welcome_mesh">Nearby phones can help pass livestreams along, extending their reach.</string>
-    <string name="ob_welcome_text">Calls and livestreams over Bluetooth. No internet or account needed.</string>
+    <string name="ob_welcome_title">Gọi điện và phát trực tiếp với những người ở gần</string>
+    <string name="ob_welcome_mesh">Điện thoại ở gần có thể giúp chuyển tiếp buổi phát trực tiếp, mở rộng phạm vi tiếp cận.</string>
+    <string name="ob_welcome_text">Gọi điện và phát trực tiếp qua Bluetooth. Không cần Internet hay tài khoản.</string>
 
-    <string name="ob_how_title">What you can do</string>
-    <string name="ob_how_call_title">Call people nearby</string>
-    <string name="ob_how_call_text">Voice or video, encrypted end to end.</string>
-    <string name="ob_how_live_title">Go live</string>
-    <string name="ob_how_live_text">Share video or audio with everyone nearby.</string>
-    <string name="ob_how_relay_title">Reach further</string>
-    <string name="ob_how_relay_text">Other phones can pass calls and video along.</string>
-    <string name="ob_how_private_title">No account</string>
-    <string name="ob_how_private_text">Nothing goes through a server.</string>
+    <string name="ob_how_title">Bạn có thể làm gì</string>
+    <string name="ob_how_call_title">Gọi cho người ở gần</string>
+    <string name="ob_how_call_text">Gọi thoại hoặc video, được mã hóa đầu cuối.</string>
+    <string name="ob_how_live_title">Phát trực tiếp</string>
+    <string name="ob_how_live_text">Chia sẻ video hoặc âm thanh với mọi người ở gần.</string>
+    <string name="ob_how_relay_title">Kết nối xa hơn</string>
+    <string name="ob_how_relay_text">Điện thoại khác có thể chuyển tiếp cuộc gọi và video.</string>
+    <string name="ob_how_private_title">Không cần tài khoản</string>
+    <string name="ob_how_private_text">Không có dữ liệu nào đi qua máy chủ.</string>
 
-    <string name="ob_perm_title">Allow access</string>
-    <string name="ob_perm_text">You can change this later in Android settings.</string>
-    <string name="ob_perm_nearby_title">Nearby devices</string>
-    <string name="ob_perm_nearby_text">MeshLive uses Bluetooth to find and connect to people nearby.</string>
-    <string name="ob_perm_location_title">Location</string>
-    <string name="ob_perm_location_text">Older Android needs this for Bluetooth. MeshLive never reads your location.</string>
+    <string name="ob_perm_title">Cho phép truy cập</string>
+    <string name="ob_perm_text">Bạn có thể thay đổi quyền này sau trong cài đặt Android.</string>
+    <string name="ob_perm_nearby_title">Thiết bị ở gần</string>
+    <string name="ob_perm_nearby_text">Téo Studio dùng Bluetooth để tìm và kết nối với những người ở gần.</string>
+    <string name="ob_perm_location_title">Vị trí</string>
+    <string name="ob_perm_location_text">Android phiên bản cũ cần quyền này cho Bluetooth. Téo Studio không đọc vị trí của bạn.</string>
     <string name="ob_perm_camera_title">Camera</string>
-    <string name="ob_perm_camera_text">For video calls and going live.</string>
-    <string name="ob_perm_mic_title">Microphone</string>
-    <string name="ob_perm_mic_text">For calls and live audio.</string>
-    <string name="ob_perm_notif_title">Notifications</string>
-    <string name="ob_perm_notif_text">So your phone rings when someone calls.</string>
-    <string name="ob_perm_allowed">Allowed</string>
-    <string name="ob_perm_missing">Not allowed yet</string>
+    <string name="ob_perm_camera_text">Dùng cho cuộc gọi video và phát trực tiếp.</string>
+    <string name="ob_perm_mic_title">Micrô</string>
+    <string name="ob_perm_mic_text">Dùng cho cuộc gọi và phát âm thanh trực tiếp.</string>
+    <string name="ob_perm_notif_title">Thông báo</string>
+    <string name="ob_perm_notif_text">Để điện thoại đổ chuông khi có người gọi.</string>
+    <string name="ob_perm_allowed">Đã cho phép</string>
+    <string name="ob_perm_missing">Chưa được cho phép</string>
 
-    <string name="ob_name_title">Hide your phone\'s name</string>
-    <string name="ob_name_text">Nearby devices will see your phone as \"Phone\" instead of its real name. This also lets Macs and PCs call you without a pairing prompt. Other Bluetooth devices (like headphones) will see \"Phone\" too. You can change this any time in Settings &gt; Privacy.</string>
-    <string name="ob_name_hide">Hide name</string>
-    <string name="ob_name_keep">Keep my name</string>
+    <string name="ob_name_title">Ẩn tên điện thoại</string>
+    <string name="ob_name_text">Thiết bị ở gần sẽ thấy tên điện thoại của bạn là “Phone” thay vì tên thật. Điều này cũng cho phép máy Mac và PC gọi cho bạn mà không cần yêu cầu ghép đôi. Các thiết bị Bluetooth khác (như tai nghe) cũng sẽ thấy “Phone”. Bạn có thể thay đổi bất cứ lúc nào trong Cài đặt &gt; Quyền riêng tư.</string>
+    <string name="ob_name_hide">Ẩn tên</string>
+    <string name="ob_name_keep">Giữ tên của tôi</string>
 
-    <string name="ob_bg_title">Work with the screen off</string>
-    <string name="ob_bg_text">Lets calls ring and video keep going while the screen is off.</string>
-    <string name="ob_bg_allowed">Done. MeshLive can keep working with the screen off.</string>
-    <string name="ob_bg_declined">Not allowed. You can change this later in Settings.</string>
+    <string name="ob_bg_title">Tiếp tục hoạt động khi tắt màn hình</string>
+    <string name="ob_bg_text">Cho phép cuộc gọi đổ chuông và video tiếp tục khi màn hình tắt.</string>
+    <string name="ob_bg_allowed">Đã xong. Téo Studio có thể tiếp tục hoạt động khi màn hình tắt.</string>
+    <string name="ob_bg_declined">Chưa được cho phép. Bạn có thể thay đổi sau trong Cài đặt.</string>
 
-    <string name="ob_ready_title">You\'re all set</string>
-    <string name="ob_ready_text">To call: both open MeshLive, stay within about 20 m, and tap them in Calls.</string>
+    <string name="ob_ready_title">Bạn đã sẵn sàng</string>
+    <string name="ob_ready_text">Để gọi: cả hai cùng mở Téo Studio, đứng cách nhau khoảng 20 m và chạm vào nhau trong mục Cuộc gọi.</string>
 </resources>

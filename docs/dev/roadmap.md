@@ -176,7 +176,7 @@ The full design texts are in [decisions](decisions/README.md), "Design records".
     M6 optional content-blind internet relay for sealed messages (TTL, delete on fetch, no logs) and/or Nostr
     gift-wrapped transport, reachable over Tor/Snowflake.
   - Long term: L1 gateway live streaming between mesh islands: a gateway phone uplinks one stream to a self-hostable
-    WebRTC SFU with SFrame end-to-end encryption keyed by MeshLive, Nostr gift-wrapped announcements for discovery and
+    WebRTC SFU with SFrame end-to-end encryption keyed by Téo Studio, Nostr gift-wrapped announcements for discovery and
     signalling, TURN over TLS, Snowflake as a last resort; the remote gateway re-injects it as a hop-local child
     keeping the original-source signature (rough cost: 50 viewers at 480p about 40 Mbps from one small server);
     L2 gateway-to-gateway IP overlays (Yggdrasil/WireGuard) for self-hosted communities; L3 community Wi-Fi mesh

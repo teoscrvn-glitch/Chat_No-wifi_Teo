@@ -302,12 +302,12 @@ internal object ConversationNotifier {
 
     private fun build(context: Context, content: NotificationContent, conversation: String, alert: Boolean): android.app.Notification {
         val publicVersion = NotificationCompat.Builder(context, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_stat_meshlive)
+            .setSmallIcon(R.drawable.ic_stat_teostudio)
             .setContentTitle(content.publicTitle)
             .setContentText(content.publicText)
             .build()
         val builder = NotificationCompat.Builder(context, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_stat_meshlive)
+            .setSmallIcon(R.drawable.ic_stat_teostudio)
             .setContentTitle(content.title)
             .setContentText(content.text)
             .setCategory(NotificationCompat.CATEGORY_MESSAGE)
@@ -344,11 +344,11 @@ internal object ConversationNotifier {
         else AndroidThreadText(context).get("mv2_ui_notify_new_messages", total)
         val appTitle = context.getString(R.string.app_name)
         val publicVersion = NotificationCompat.Builder(context, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_stat_meshlive).setContentTitle(appTitle).setContentText(generic).build()
+            .setSmallIcon(R.drawable.ic_stat_teostudio).setContentTitle(appTitle).setContentText(generic).build()
         manager.notify(
             SUMMARY_ID,
             NotificationCompat.Builder(context, CHANNEL_ID)
-                .setSmallIcon(R.drawable.ic_stat_meshlive)
+                .setSmallIcon(R.drawable.ic_stat_teostudio)
                 .setContentTitle(appTitle)
                 .setContentText(generic)
                 .setCategory(NotificationCompat.CATEGORY_MESSAGE)

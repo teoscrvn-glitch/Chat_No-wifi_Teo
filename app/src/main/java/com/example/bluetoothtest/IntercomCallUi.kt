@@ -70,7 +70,7 @@ internal class IntercomCallUi(
 
     /** Ringing or calling as a voice call: the panel replaces the black video area. */
     fun showPendingVoice(incoming: Boolean) {
-        voiceTypeText.text = if (incoming) "Incoming voice call" else "Calling…"
+        voiceTypeText.text = if (incoming) "Cuộc gọi thoại đến" else "Đang gọi…"
         voiceTypeText.visibility = View.VISIBLE
         voicePanel.visibility = View.VISIBLE
     }

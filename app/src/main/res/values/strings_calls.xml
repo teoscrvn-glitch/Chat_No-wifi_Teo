@@ -1,50 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Settings > Features for calls (CallFeatureSettings.kt, settings_features_calls.xml) and call-screen notices. -->
 <resources>
-    <string name="settings_section_features">Features</string>
-    <string name="feature_benchmark_note">This is a benchmark launch. These switches show the launch options and cannot be changed.</string>
+    <string name="settings_section_features">Tính năng</string>
+    <string name="feature_benchmark_note">Đây là lần chạy kiểm thử hiệu năng. Các công tắc này hiển thị tùy chọn khởi chạy và không thể thay đổi.</string>
 
-    <string name="feature_voice_calls">Voice calls</string>
-    <string name="feature_voice_calls_description">Call someone without video, and add video during the call. A voice call plays from the earpiece. Someone on an older version of the app answers with their camera on.</string>
+    <string name="feature_voice_calls">Cuộc gọi thoại</string>
+    <string name="feature_voice_calls_description">Gọi cho người khác mà không bật video và có thể bật video trong cuộc gọi. Âm thanh phát qua loa thoại. Người dùng phiên bản cũ sẽ trả lời với camera bật.</string>
 
-    <string name="feature_ringback">Play ringing tone</string>
-    <string name="feature_ringback_description">Hear a ringing tone while the other phone rings.</string>
+    <string name="feature_ringback">Phát âm báo chờ</string>
+    <string name="feature_ringback_description">Nghe âm báo trong khi điện thoại bên kia đổ chuông.</string>
 
-    <string name="feature_ear_camera_pause">Pause camera at ear</string>
-    <string name="feature_ear_camera_pause_description">In a video call with sound on the earpiece, stop sending your camera while the phone is held to your ear.</string>
+    <string name="feature_ear_camera_pause">Tạm dừng camera khi áp tai</string>
+    <string name="feature_ear_camera_pause_description">Trong cuộc gọi video khi âm thanh phát qua loa thoại, ngừng gửi hình ảnh camera khi bạn áp điện thoại vào tai.</string>
 
-    <string name="feature_lock_screen_calls">Show calls on lock screen</string>
-    <string name="feature_lock_screen_calls_description">An incoming call turns the screen on and appears over the lock screen. The caller\'s name stays hidden until you unlock, unless you allow it below.</string>
-    <string name="feature_full_screen_needed">Android needs your permission to show call alerts over the lock screen.</string>
-    <string name="feature_full_screen_open">Open Android settings</string>
-    <string name="fsi_banner_text">Allow full-screen incoming calls: Android shows calls from MeshLive only as a notification while your phone is locked or you are in another app.</string>
-    <string name="fsi_banner_allow">Allow</string>
-    <string name="call_busy_declined_while_dialling">%1$s called while you were calling %2$s. They were told you are busy; your call goes on.</string>
-    <string name="call_busy_declined">%1$s called while you were dialling. They were told you are busy.</string>
+    <string name="feature_lock_screen_calls">Hiển thị cuộc gọi trên màn hình khóa</string>
+    <string name="feature_lock_screen_calls_description">Cuộc gọi đến sẽ bật màn hình và hiển thị phía trên màn hình khóa. Tên người gọi được ẩn cho đến khi bạn mở khóa, trừ khi bạn cho phép bên dưới.</string>
+    <string name="feature_full_screen_needed">Android cần bạn cấp quyền hiển thị cảnh báo cuộc gọi trên màn hình khóa.</string>
+    <string name="feature_full_screen_open">Mở cài đặt Android</string>
+    <string name="fsi_banner_text">Cho phép cuộc gọi đến hiển thị toàn màn hình: Android hiện chỉ hiển thị thông báo cuộc gọi từ Téo Studio khi điện thoại đang khóa hoặc bạn đang dùng ứng dụng khác.</string>
+    <string name="fsi_banner_allow">Cho phép</string>
+    <string name="call_busy_declined_while_dialling">%1$s đã gọi khi bạn đang gọi cho %2$s. Họ được thông báo rằng bạn đang bận; cuộc gọi hiện tại vẫn tiếp tục.</string>
+    <string name="call_busy_declined">%1$s đã gọi khi bạn đang thực hiện cuộc gọi. Họ được thông báo rằng bạn đang bận.</string>
 
-    <string name="feature_call_notifications">Call buttons in notifications</string>
-    <string name="feature_call_notifications_description">Incoming and ongoing calls show Answer, Decline and Hang up buttons in the notification.</string>
+    <string name="feature_call_notifications">Nút điều khiển cuộc gọi trong thông báo</string>
+    <string name="feature_call_notifications_description">Cuộc gọi đến và cuộc gọi đang diễn ra sẽ có các nút Trả lời, Từ chối và Gác máy trong thông báo.</string>
 
-    <string name="feature_lock_screen_names">Show names on lock screen</string>
-    <string name="feature_lock_screen_names_description">Off: a locked phone shows only “Incoming call”. Anyone who can see your screen can read a name shown here.</string>
+    <string name="feature_lock_screen_names">Hiển thị tên trên màn hình khóa</string>
+    <string name="feature_lock_screen_names_description">Tắt: màn hình khóa chỉ hiển thị “Cuộc gọi đến”. Bất kỳ ai nhìn thấy màn hình đều có thể đọc tên được hiển thị tại đây.</string>
 
-    <string name="feature_messages">Chats (beta)</string>
-    <string name="feature_messages_description">Send messages, voice notes and photos to a contact. They\'re delivered when your phones are near each other.</string>
+    <string name="feature_messages">Trò chuyện (beta)</string>
+    <string name="feature_messages_description">Gửi tin nhắn, ghi âm giọng nói và ảnh cho một liên hệ. Tin nhắn được chuyển khi hai điện thoại ở gần nhau.</string>
 
-    <string name="feature_auto_sync">Send chats automatically</string>
-    <string name="feature_auto_sync_description">When a contact comes into range, send and receive waiting messages without a tap. Needs Chats.</string>
+    <string name="feature_auto_sync">Tự động gửi tin nhắn</string>
+    <string name="feature_auto_sync_description">Khi một liên hệ đi vào phạm vi kết nối, tự động gửi và nhận tin nhắn đang chờ mà không cần chạm. Cần bật Trò chuyện.</string>
 
-    <string name="feature_names">Names and stream titles</string>
-    <string name="feature_names_description">Add an optional name to your ID and a title to your livestream. A stream title can be seen by anyone nearby before they join.</string>
+    <string name="feature_names">Tên và tiêu đề buổi phát</string>
+    <string name="feature_names_description">Thêm tên tùy chọn vào ID và tiêu đề cho buổi phát trực tiếp. Mọi người ở gần có thể thấy tiêu đề trước khi tham gia.</string>
 
     <!-- Call screen -->
-    <string name="call_peer_no_voice">%1$s\'s app does not support voice calls, so it started its camera. You can turn on your video too.</string>
-    <string name="call_name_hidden_locked">Encrypted call</string>
-    <string name="call_name_hidden_locked_hint">Unlock to see who is calling.</string>
-    <string name="call_incoming_lookalike">The name resembles %1$s, but this phone hasn\'t been verified as that contact. Check with them in person before sharing anything private.</string>
+    <string name="call_peer_no_voice">Ứng dụng của %1$s không hỗ trợ cuộc gọi thoại nên camera đã được bật. Bạn cũng có thể bật video của mình.</string>
+    <string name="call_name_hidden_locked">Cuộc gọi được mã hóa</string>
+    <string name="call_name_hidden_locked_hint">Mở khóa để xem ai đang gọi.</string>
+    <string name="call_incoming_lookalike">Tên có vẻ giống %1$s, nhưng điện thoại này chưa được xác minh là liên hệ đó. Hãy xác nhận trực tiếp với họ trước khi chia sẻ thông tin riêng tư.</string>
     <!-- Hold Mute to talk (TalkBack) -->
-    <string name="call_talk_action">Talk</string>
-    <string name="call_muted_again">Muted</string>
-    <string name="call_unmute_description">Unmute your microphone. Touch and hold to talk while you hold. With a screen reader, use the Talk action to start and stop talking.</string>
-    <string name="call_mute_description">Mute your microphone</string>
+    <string name="call_talk_action">Nói</string>
+    <string name="call_muted_again">Đã tắt micrô</string>
+    <string name="call_unmute_description">Bật micrô. Nhấn giữ để nói trong khi giữ nút. Với trình đọc màn hình, dùng thao tác Nói để bật và tắt micrô.</string>
+    <string name="call_mute_description">Tắt micrô</string>
 </resources>

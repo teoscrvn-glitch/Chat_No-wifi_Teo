@@ -42,7 +42,7 @@ internal data class CodecSession(val width: Int, val height: Int, val fps: Int) 
 }
 
 /**
- * DECISIONS "Design HC", table "Decode coverage without an add-on", kept as data: the codecs every MeshLive platform
+ * DECISIONS "Design HC", table "Decode coverage without an add-on", kept as data: the codecs every Téo Studio platform
  * (Android, Apple, Windows) decodes without an add-on. It drives the stream order (open question Q-HC1, option A) and
  * changes only by a reviewed update when a platform's coverage changes. Today: VP9 and H.264; HEVC needs Windows'
  * paid extension and AV1 needs hardware or an add-on on Apple and Windows.

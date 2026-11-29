@@ -15,7 +15,7 @@
 - **Build.** Meson and ninja: static, 8-bit only (`-Dbitdepths=8`), assembly on, tools and tests off.
 - **Targets.** Explicit cross files with deployment minima: iPhone arm64, simulator arm64 and x86_64, macOS arm64 and x86_64 (NASM only for x86).
 - **Output.** An ignored `Vendor/DAV1D.xcframework`, with a "not linked" stub when absent, like VPX.
-- **Source.** No changes to dav1d; MeshLive adds only its own C shim.
+- **Source.** No changes to dav1d; Téo Studio adds only its own C shim.
 - **Notices.** `Vendor/DAV1D-COPYING` reproduces upstream COPYING. The THIRD_PARTY_NOTICES entry gives version, URL, hash and BSD-2-Clause. It also says AOMedia members license their AV1-essential patents royalty-free under the AOMedia Patent License 1.0; that licence covers its licensors' patents, not every third party's.
 
 **Decoder adapter (bounded; review 2 F9).**

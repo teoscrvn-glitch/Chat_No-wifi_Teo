@@ -255,7 +255,7 @@ internal const val PREF_ADVANCED_SETTINGS = "advanced_settings"
 
 /**
  * Every feature spec, registered in one place and in dependency order (parents first). MainActivity calls it before each
- * catalog refresh and [MeshLiveApplication] at process start, so a receiver, service or provider that runs before any
+ * catalog refresh and [Téo StudioApplication] at process start, so a receiver, service or provider that runs before any
  * screen reads the same snapshot a user launch would (switch audit B15).
  */
 internal object AppFeatures {

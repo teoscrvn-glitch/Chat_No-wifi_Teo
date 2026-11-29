@@ -30,7 +30,7 @@ HEVC compresses about as well as VP9, or slightly better. H.264 needs noticeably
 
 **Decode coverage without an add-on.** This table drives the stream order (Q-HC1). It is kept as data in code (`StreamCodecCoverage`) and changed only by a reviewed update when a platform's coverage changes.
 
-| Codec | Android (API 29+) | Apple (iOS 16+, macOS 13+) | Windows | Every MeshLive platform without an add-on? |
+| Codec | Android (API 29+) | Apple (iOS 16+, macOS 13+) | Windows | Every Téo Studio platform without an add-on? |
 | --- | --- | --- | --- | --- |
 | VP9 | Required (CDD [5.3/H-0-5]) | Bundled libvpx, or VideoToolbox | Built in, through the preinstalled VP9 Video Extensions | Yes |
 | H.264 | Required ([5.3/H-0-1]) | VideoToolbox | Built in (not on "N" editions without the Media Feature Pack) | Yes |
@@ -114,11 +114,11 @@ The way to lift the ASUS protection for HEVC is a later A/B, "msmnile HEVC calls
 - A keyframe request gets an IDR.
 
 **Patents, distribution and the decoder surface.**
-- MeshLive uses only the platform's own HEVC and H.264 encoders and decoders: MediaCodec, VideoToolbox, Media Foundation. It never ships, bundles or downloads an HEVC or H.264 codec of its own (no x265, x264, OpenH264, libde265, FFmpeg or similar).
+- Téo Studio uses only the platform's own HEVC and H.264 encoders and decoders: MediaCodec, VideoToolbox, Media Foundation. It never ships, bundles or downloads an HEVC or H.264 codec of its own (no x265, x264, OpenH264, libde265, FFmpeg or similar).
 - Its code only reads NAL headers and a few parameter-set and slice-header fields, and splits access units into packets.
 - The platform vendor licenses the codec it ships, which is why Windows sells HEVC decoding as an extension.
 - F-Droid: the build adds no binary, library or non-free dependency, and calling MediaCodec is ordinary platform API use.
-- Feeding HEVC to the GPU through D3D11 video acceleration without Microsoft's extension would make MeshLive an HEVC decoder front-end (bitstream into acceleration structures). That raises patent and no-external-code concerns. It is not proposed; open question Q-HC3 below is open.
+- Feeding HEVC to the GPU through D3D11 video acceleration without Microsoft's extension would make Téo Studio an HEVC decoder front-end (bitstream into acceleration structures). That raises patent and no-external-code concerns. It is not proposed; open question Q-HC3 below is open.
 - This is the project's engineering position, not legal advice.
 - **Threats (L9).** Forwarded stream video is sealed for the audience but not signed by the source, so any admitted forwarder can hand crafted access units to its children. A call peer can do the same.
   - The validator is a structural gate, not a sanitizer: it bounds sizes and shapes and rejects features we do not use, but a bitstream that passes still reaches a platform decoder.
@@ -178,7 +178,7 @@ The way to lift the ASUS protection for HEVC is a later A/B, "msmnile HEVC calls
   | C. A new compact version | Room for both | Every shipped decoder rejects the UUID, so iPhones become invisible to older builds. Rejected |
 
 - **Q-HC3 (open; asked on 2026-10-27: why not use the GPU decoder directly).** Recommendation: **A, keep the extension**.
-  - Why the GPU is not simply used: D3D11 video decoding has no "decode this HEVC stream" call. The application must parse every slice and parameter set into the DXVA picture and slice structures and manage the reference pictures, which is the front half of an HEVC decoder. MeshLive would then implement HEVC decoding itself. That is patent exposure that Microsoft's paid extension licenses, and either new decoder code or adapted external code, which the project's rules forbid. It is also a large parser in the app's own process.
+  - Why the GPU is not simply used: D3D11 video decoding has no "decode this HEVC stream" call. The application must parse every slice and parameter set into the DXVA picture and slice structures and manage the reference pictures, which is the front half of an HEVC decoder. Téo Studio would then implement HEVC decoding itself. That is patent exposure that Microsoft's paid extension licenses, and either new decoder code or adapted external code, which the project's rules forbid. It is also a large parser in the app's own process.
   - **A. Keep Microsoft's HEVC Video Extensions (recommended).** No decoder code of our own; PCs without the extension cannot decode HEVC (the Q-HC1 cost).
   - **B. Our own DXVA HEVC front end.** HEVC on every PC with a capable GPU, at the cost of months of decoder work, patent exposure and attack surface.
   - **C. Make PC viewers irrelevant to HEVC.** Q-HC1 option A already keeps hardware-VP9 sources on VP9, and H.264 or AV1 (dav1d, Q-AD1) cover the rest wherever the source has them.

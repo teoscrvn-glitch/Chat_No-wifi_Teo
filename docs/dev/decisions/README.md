@@ -2,7 +2,7 @@
 
 *Engineering log for contributors: the measured reasons behind the app's behaviour. You do not need it to use or build the app.*
 
-This file records why MeshLive behaves the way it does: which behaviour was kept, changed or left experimental, and the measurements behind each choice, so a later change can challenge them with evidence. The raw benchmark evidence (recordings, logs, traces) is not stored in this repository; only the conclusions and the numbers that support them are kept here. The numbers come from the project's own reference phones and are engineering measurements, not certification: they never approve another build, phone, input or topology. Case state and freshness are tracked by the test harness (see [testing.md](../testing.md)).
+This file records why Téo Studio behaves the way it does: which behaviour was kept, changed or left experimental, and the measurements behind each choice, so a later change can challenge them with evidence. The raw benchmark evidence (recordings, logs, traces) is not stored in this repository; only the conclusions and the numbers that support them are kept here. The numbers come from the project's own reference phones and are engineering measurements, not certification: they never approve another build, phone, input or topology. Case state and freshness are tracked by the test harness (see [testing.md](../testing.md)).
 
 Every phone uses the same acceptance standard. A regression seen on one device is evidence for the capability or stack behaviour it implicates, not a special pass standard. Reference phones: S24 (SM-S921B), S22 (SM-S901E), M31 (SM-M315F), A55 (SM-A556E), ASUS (ASUS_I01WD), Xiaomi (Redmi 23053RN02I) and A15s (OPPO CPH2179). A historical Redmi and the later Xiaomi are different devices. Build identifiers such as `2cbdafb1` are short hashes of frozen test builds.
 
@@ -22,7 +22,7 @@ One page per decision or design record, numbered in order of first appearance.
 | No. | Record | Status | Summary |
 | --- | --- | --- | --- |
 | 0001 | [Product direction (2026-10-09)](0001-product-direction-2026-10-09.md) |  | Decisions are made from the point of view of the people who would use this app (no Wi-Fi or cell service: disasters, remote places and crowded events, off-grid sites), and... |
-| 0002 | [App identity and signing (2026-10-22)](0002-app-identity-and-signing-2026-10-22.md) |  | MeshLive GitHub organisation; iOS uses the same id). |
+| 0002 | [App identity and signing (2026-10-22)](0002-app-identity-and-signing-2026-10-22.md) |  | Téo Studio GitHub organisation; iOS uses the same id). |
 | 0003 | [One name, fewer switches (2026-11-04)](0003-one-name-fewer-switches-2026-11-04.md) |  | fixed ID and could not find phones that had it on: on the published 0.4.4, a phone with it off showed "No one found yet" for over a minute while the other phone listed it as... |
 | 0004 | [Owner answers on open questions (2026-10-27 to 2026-11-06)](0004-owner-answers-on-open-questions-2026-10-27-to-2026-11-06.md) |  | test_call_head_of_line=gatt_default, GATT, 60 s video, ABAB): video fragments not worse (playout p50 250/263 ms Mac->M31, 250/250 M31->Mac; off arm had 502/455 ms outliers;... |
 | 0005 | [S22 (Android 16) Bluetooth main-thread wedge under high-rate LE CoC streams (2026-11-07)](0005-s22-android-16-bluetooth-main-thread-wedge-under-high-rate-l.md) |  | A Samsung S22 on Android 16 receiving an LE CoC stream of small SDUs (an ASUS sender, 245-byte SDUs, 1280x720 at 30 fps, 1200 kbps) hangs its Bluetooth main thread: the scanner... |

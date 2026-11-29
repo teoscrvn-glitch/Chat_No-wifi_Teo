@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Experimental viewer frame age (ViewerFeatures.kt, ViewerFrameAgeController.kt, phone test T11). -->
 <resources>
-    <string name="feat_viewer_frame_age">Warn when video freezes</string>
-    <string name="feat_viewer_frame_age_description">While you watch a stream, dim a frozen picture and say so when it stops updating or the connection to the sender is lost, instead of leaving it on screen as if it were live. A small label shows how long ago the picture last updated. That time is counted on this phone from the last picture it received; it is not the delay from the camera.</string>
+    <string name="feat_viewer_frame_age">Cảnh báo khi video bị đứng</string>
+    <string name="feat_viewer_frame_age_description">Khi xem buổi phát, làm mờ hình ảnh bị đứng và thông báo khi hình ảnh ngừng cập nhật hoặc mất kết nối với người gửi, thay vì để hình ảnh cũ trên màn hình như thể vẫn đang trực tiếp. Nhãn nhỏ cho biết hình ảnh được cập nhật lần cuối cách đây bao lâu. Thời gian được tính trên điện thoại này từ lúc nhận hình ảnh cuối cùng; không phải độ trễ từ camera.</string>
 
-    <string name="viewer_signal_lost">Signal lost — reconnecting</string>
-    <string name="viewer_picture_stalled">Picture stalled — waiting</string>
-    <string name="viewer_last_picture">Last picture %1$s ago</string>
-    <string name="viewer_last_update">Last update %1$s ago</string>
-    <string name="watch_status_signal_lost">Signal lost</string>
-    <string name="watch_status_stalled">Picture stalled</string>
-    <string name="watch_state_muted">Muted</string>
-    <string name="watch_state_camera_off">Camera off</string>
-    <string name="watch_state_muted_camera_off">Camera off, muted</string>
-    <string name="feat_live_media_state">Show Muted and Camera off to viewers</string>
-    <string name="feat_live_media_state_description">While you are live, tell viewers when you mute your microphone or turn your camera off, and show them the same when a broadcaster does. Every phone and relay in the chain needs this version, so keep it off until they have it. Off: viewers just hear silence or see a still picture.</string>
-    <string name="feat_call_bluetooth_output">Bluetooth headset for call audio</string>
-    <string name="feat_call_bluetooth_output_description">Offer a connected Bluetooth headset or speaker in the call audio output list (Android 12 and newer). Bluetooth audio shares the radio that carries the call, so the call can get less reliable. Off: call audio uses the phone speaker, earpiece or a plugged-in headset only.</string>
+    <string name="viewer_signal_lost">Mất tín hiệu — đang kết nối lại</string>
+    <string name="viewer_picture_stalled">Hình ảnh bị đứng — đang chờ</string>
+    <string name="viewer_last_picture">Hình ảnh cuối cùng cách đây %1$s</string>
+    <string name="viewer_last_update">Cập nhật lần cuối %1$s trước</string>
+    <string name="watch_status_signal_lost">Mất tín hiệu</string>
+    <string name="watch_status_stalled">Hình ảnh bị đứng</string>
+    <string name="watch_state_muted">Đã tắt tiếng</string>
+    <string name="watch_state_camera_off">Camera đã tắt</string>
+    <string name="watch_state_muted_camera_off">Camera đã tắt, micrô đã tắt</string>
+    <string name="feat_live_media_state">Hiển thị trạng thái Đã tắt tiếng và Camera tắt cho người xem</string>
+    <string name="feat_live_media_state_description">Khi bạn phát trực tiếp, thông báo cho người xem lúc bạn tắt micrô hoặc camera; đồng thời hiển thị trạng thái tương tự khi người phát làm vậy. Mọi điện thoại và thiết bị chuyển tiếp trong chuỗi đều cần phiên bản này, vì vậy hãy tắt cho đến khi họ cập nhật. Khi tắt: người xem chỉ nghe im lặng hoặc thấy hình ảnh đứng.</string>
+    <string name="feat_call_bluetooth_output">Tai nghe Bluetooth cho âm thanh cuộc gọi</string>
+    <string name="feat_call_bluetooth_output_description">Hiển thị tai nghe hoặc loa Bluetooth đã kết nối trong danh sách đầu ra âm thanh cuộc gọi (Android 12 trở lên). Âm thanh Bluetooth dùng chung sóng vô tuyến với cuộc gọi nên kết nối có thể kém ổn định hơn. Khi tắt: âm thanh cuộc gọi chỉ dùng loa điện thoại, loa thoại hoặc tai nghe cắm dây.</string>
 </resources>

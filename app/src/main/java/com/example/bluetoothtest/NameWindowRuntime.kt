@@ -263,7 +263,7 @@ internal object NameWindowNotification {
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_stat_meshlive)
+            .setSmallIcon(R.drawable.ic_stat_teostudio)
             .setContentTitle(context.getString(R.string.visible_name_notification_title))
             .setContentText(context.getString(R.string.visible_name_notification_text, name))
             .setOngoing(true)

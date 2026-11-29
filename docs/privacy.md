@@ -1,6 +1,6 @@
 # Privacy and security
 
-For users: what other people can learn about you when you use MeshLive, what is hidden, and what is not. The wire-level rules are in [protocol reference](dev/protocol/README.md).
+For users: what other people can learn about you when you use Téo Studio, what is hidden, and what is not. The wire-level rules are in [protocol reference](dev/protocol/README.md).
 
 - [In short](#in-short)
 - [What nearby phones can see](#what-nearby-phones-can-see)
@@ -29,7 +29,7 @@ security audit. The sections below give the detail.
 
 ## What nearby phones can see
 
-Anyone with a Bluetooth scanner in range can read what MeshLive broadcasts. They do not need to connect or pair. The
+Anyone with a Bluetooth scanner in range can read what Téo Studio broadcasts. They do not need to connect or pair. The
 **content** of calls, streams and messages is encrypted. What the announcements reveal depends on the settings and the
 app versions below.
 
@@ -70,11 +70,11 @@ messages and show a random Wi-Fi Aware address on air; the name is new for every
 Wi-Fi link is open, the other phone can reach other apps on this phone that accept network connections from any network.
 On a call, the other phone is the person you are talking to, or the relaying phone next to yours. On a live stream it can
 be anyone: every phone that watches or passes on your stream, and the phone you get a stream from, which may be a stranger
-or a decoy. A stream link proves that the other phone holds a MeshLive key, not who it is. So with this switch on, a
+or a decoy. A stream link proves that the other phone holds a Téo Studio key, not who it is. So with this switch on, a
 stranger who joins your stream, or whose stream you tap, becomes a Wi-Fi neighbour of your phone. If you stream to, or
 watch streams from, people you do not know, keep this switch off.
 On a live stream the first greeting between phones is not encrypted, so anyone listening nearby, not only the phones you
-stream with, can read which MeshLive version you use: whenever "Tell me about newer versions nearby" is on (the default),
+stream with, can read which Téo Studio version you use: whenever "Tell me about newer versions nearby" is on (the default),
 and, while this Wi-Fi switch is on, even if you turned that off. The phones next to this one when it relays a call can
 also see the version while this switch is on. A switch turned on during a call or live stream
 works from the next one. *Wider reach over Wi-Fi* also publishes the same 22-byte announcement that Bluetooth broadcasts,
@@ -83,14 +83,14 @@ show; nearby Wi-Fi devices can additionally see that the phone uses Wi-Fi Aware.
 the phone takes a new Wi-Fi Aware address with a new name whenever it can; while a Wi-Fi link is open the phone's Wi-Fi
 address may not change. To connect to a phone seen only over Wi-Fi the phones use a data-path key that anyone can compute
 from the public service name, so any nearby phone can open such a link before it proves who it is, and that layer only
-protects against passive listeners that do not run MeshLive; the signed, encrypted link handshake is what protects the call,
+protects against passive listeners that do not run Téo Studio; the signed, encrypted link handshake is what protects the call,
 exactly as on Bluetooth. Until that handshake completes, the device that opened the link is a Wi-Fi neighbour of your phone
 and can reach other apps in the way described above; the app serves one such device at a time and closes the link if the
 handshake has not completed about 10 seconds after the connection was accepted, and a device can try again. A phone that completes that handshake counts as connected for the rest of that call or stream join,
 even if it used a throwaway identity made just for it, the same as on Bluetooth: the handshake proves the other phone holds a
-MeshLive key, not whose phone it is, so check the person before you trust them. On Android 11 and 12 the phone cannot check
+Téo Studio key, not whose phone it is, so check the person before you trust them. On Android 11 and 12 the phone cannot check
 which Wi-Fi band such a link would use, so it finds people over Wi-Fi but does not open Wi-Fi-only links. *Wi-Fi Direct* shows the phone's Wi-Fi Direct name to everyone nearby while a group is active (on both phones: the phone that joins shows its name too; "Hide phone name" changes the Bluetooth name only, so this can still be the name you gave the phone; the switch's description shows the name when Android reports it), its
-network name has a pattern that identifies MeshLive, a nearby device can send the phone an invitation to connect, and the
+network name has a pattern that identifies Téo Studio, a nearby device can send the phone an invitation to connect, and the
 Wi-Fi Direct address may be recognised across calls where the phone's maker does not randomise it.
 
 **Wi-Fi Direct cleanup.** Groups created for calls are removed when the call or carrier ends. The app keeps a sealed list of the names of its own groups only to clean up after a crash; the list holds no keys and no addresses. If a group cannot be closed, the app says so and asks you to turn Wi-Fi off and on. With an always-on VPN that blocks connections outside the VPN, a Wi-Fi Direct link may not connect; the call stays on Bluetooth.
@@ -130,7 +130,7 @@ the middle, so a relayed call from a stranger is marked "via a phone nearby".
   shows its name and address while it is discoverable.
 - **Paired phones.** A phone that is paired with yours through Android can work out your rotating LE addresses.
 - **The Bluetooth device name** can be read by any phone that connects, before the handshake, and is shown by Classic
-  lookups. MeshLive never renames the phone without asking. With rotating IDs on, connectable announcements are
+  lookups. Téo Studio never renames the phone without asking. With rotating IDs on, connectable announcements are
   non-discoverable on Android 14 and newer, which makes the phone refuse the name to an unpaired phone that connects
   through them. In the test the S24 (Android 16) sent them that way and the ASUS (Android 11) and M31 (Android 12) did
   not, so on Android 13 and older the name stays readable. Links your phone opens itself still show the name to the
@@ -195,7 +195,7 @@ when the screen is off, and what each one can and cannot reveal.
   It only opens the system dialog; nothing changes without your tap. It affects battery use, not what is shared.
 - **Location type on Android 10 and 11 only.** Those versions deliver Bluetooth search results to an app in the
   background only if its foreground service declares the location type, so the app declares `FOREGROUND_SERVICE_LOCATION`
-  and uses the type on Android 10-11, and only while the phone's Location switch is on. MeshLive never reads,
+  and uses the type on Android 10-11, and only while the phone's Location switch is on. Téo Studio never reads,
   stores or sends your location, and it requests no background-location permission. On those versions Android also needs
   the Location switch on for Bluetooth searches at all. When it is off, only Settings > Advanced > Help and feedback
   says so; the status dot still shows "Ready" and the Calls list only says "No one found yet".
@@ -210,7 +210,7 @@ when the screen is off, and what each one can and cannot reveal.
   switch on. *Use Wi-Fi when it helps* asks for nothing before Android 13. The app never reads where you are.
 - **Start after a restart.** `RECEIVE_BOOT_COMPLETED` is declared for an opt-in "resume relaying after a restart".
   The receiver is disabled in the manifest and stays inert unless you turn that option on, and Settings does not offer
-  it. So after the phone restarts, MeshLive does not run, and nobody can call you, until you open it again.
+  it. So after the phone restarts, Téo Studio does not run, and nobody can call you, until you open it again.
 - **Why the app stopped.** At each start the app reads Android's own record of why the previous process ended (for
   example the system freed memory, the phone maker's battery manager stopped it, or you swiped it away) and keeps the newest
   timestamp and the last unexpected reason on the phone, in its private storage and its local log, to explain a missed
@@ -227,13 +227,13 @@ when the screen is off, and what each one can and cannot reveal.
 
 ## Contacting us
 
-**Settings > Contact us** and **Report > Tell MeshLive** open a draft to **meshlive.dev@gmail.com** in
-your own email app. Nothing is sent until you choose to send it. MeshLive adds no identifiers, logs or
+**Settings > Contact us** and **Report > Tell Téo Studio** open a draft to **meshlive.dev@gmail.com** in
+your own email app. Nothing is sent until you choose to send it. Téo Studio adds no identifiers, logs or
 attachments. We only see what you write and the sender information your email app sends, including
 your email address. If no email app is available, you can copy the address instead.
 
 **Report** by itself tells nobody. It blocks the person and hides them on this phone ("Blocked and hidden on this
-phone"); MeshLive and the person you reported learn nothing unless you then tap **Tell MeshLive** and send the email
+phone"); Téo Studio and the person you reported learn nothing unless you then tap **Tell Téo Studio** and send the email
 yourself.
 
 ## Measurements
@@ -269,7 +269,7 @@ an area can be followed by the timing of its announcements, and a few capability
 one session on four phones. 
 ## Security model and limitations
 
-What MeshLive protects, and what it does not. The full rules are in [protocol reference](dev/protocol/README.md); to report a
+What Téo Studio protects, and what it does not. The full rules are in [protocol reference](dev/protocol/README.md); to report a
 problem privately, read [SECURITY.md](../SECURITY.md).
 
 **Encrypted and authenticated.**
@@ -314,7 +314,7 @@ problem privately, read [SECURITY.md](../SECURITY.md).
 
 **What is not hidden.**
 
-- **Discovery is public.** Anyone with a Bluetooth scanner can see that a MeshLive phone is nearby, whether it offers a
+- **Discovery is public.** Anyone with a Bluetooth scanner can see that a Téo Studio phone is nearby, whether it offers a
   stream or accepts calls, and the stream's rough size and bitrate.
 - **Rotating IDs, with limits.** Announcements carry a random ID that changes every 15 minutes (on by default), so a passive scanner could not follow a phone across the three ID changes we measured. The identity of
   everyone taking part in a live stream (source, viewers and phones passing it on), Classic Bluetooth addresses, paired phones, a lone phone's announcement timing and a few capability
@@ -324,7 +324,7 @@ problem privately, read [SECURITY.md](../SECURITY.md).
   happening" and often "voice only" versus "video". A first Classic contact with an unpaired phone can expose its name
   and address while it is discoverable.
 - **No authenticated radio link on LE.** LE GATT and CoC (and Classic without pairing) have no Android-level
-  authenticated link key. MeshLive's own handshakes do not depend on one, so an active attacker between the phones
+  authenticated link key. Téo Studio's own handshakes do not depend on one, so an active attacker between the phones
   cannot read or forge content, but can drop, delay or jam traffic.
 - **A prefix is not an owner.** Discovery binds a connection to a 48-bit prefix of the node ID, which a determined
   attacker could try to grind a key for. Compare the QR code or safety code with a contact in person; a verified

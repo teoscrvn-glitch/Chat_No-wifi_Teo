@@ -1,6 +1,6 @@
-# MeshLive architecture
+# Téo Studio architecture
 
-For developers and curious readers: how MeshLive is put together (modules, radio links, sender and receiver pipelines, relay chains, calls, identity at a high level, distribution) and a summary of the experimental switches. Wire formats and security rules are in [protocol reference](protocol/README.md); building is in [building.md](building.md); testing is in [testing.md](testing.md); unfinished work is in [roadmap.md](roadmap.md).
+For developers and curious readers: how Téo Studio is put together (modules, radio links, sender and receiver pipelines, relay chains, calls, identity at a high level, distribution) and a summary of the experimental switches. Wire formats and security rules are in [protocol reference](protocol/README.md); building is in [building.md](building.md); testing is in [testing.md](testing.md); unfinished work is in [roadmap.md](roadmap.md).
 
 Some words used throughout:
 
@@ -15,7 +15,7 @@ Some words used throughout:
 | RFCOMM | Bluetooth Classic's serial-port style byte stream. |
 | LE | Bluetooth Low Energy. |
 | L2CAP CoC | LE "connection-oriented channel": a byte stream over LE with its own flow control (a credit-based L2CAP channel). |
-| GATT | The LE attribute protocol. MeshLive builds a bounded byte stream out of GATT writes and notifications when CoC is not available or wanted. |
+| GATT | The LE attribute protocol. Téo Studio builds a bounded byte stream out of GATT writes and notifications when CoC is not available or wanted. |
 | Bounded media age | An experimental policy that limits how old video may become by degrading it (lower rate, skipped frames, audio-only) instead of letting delay grow without limit. The default is "no frame loss": delay grows and playout absorbs it. |
 
 ## Contents
@@ -84,7 +84,7 @@ Some words used throughout:
 ## Where the code is
 
 Everything under `app/src/main/java/com/example/bluetoothtest/` (the Kotlin package keeps its original name; the
-product is MeshLive). Native code is in `app/src/main/cpp/`.
+product is Téo Studio). Native code is in `app/src/main/cpp/`.
 
 | Area | Main files | What they do |
 | --- | --- | --- |
@@ -154,7 +154,7 @@ never an ID.
 
 ## Transports
 
-MeshLive carries media over one of three Bluetooth transports. The user picks one in Settings; the app never
+Téo Studio carries media over one of three Bluetooth transports. The user picks one in Settings; the app never
 silently swaps it for another (the one exception is the experimental automatic GATT fallback in the register).
 
 | Transport | Default? | Pairing | Notes |
@@ -313,7 +313,7 @@ Bluetooth transport -> BMS1 open -> BME1 open -> BTV3 parse
 
 ## Relay chains and mesh
 
-MeshLive is a tree of hop-local relationships, not a routed network.
+Téo Studio is a tree of hop-local relationships, not a routed network.
 
 - **One parent, direct children.** A viewer has one parent. A forwarding viewer offers **one** downstream child. A
   source may accept several direct viewers within its measured link budget. Each phone acts only on its parent and
@@ -514,12 +514,12 @@ was correct in code, not that a phone has passed it. Android and OEM integration
 require network-state permission for network-constrained jobs. The
 [PackageInstaller Session contract](https://developer.android.com/reference/android/content/pm/PackageInstaller.Session#commit(android.content.IntentSender))
 requires a mutable status PendingIntent for targets 35+ and reports pending user action. Version precedence follows the [SemVer rules](https://semver.org/#spec-item-11). These contracts do not prove
-Samsung or HyperOS UI behaviour. Once the user is already in Android's confirmation UI, MeshLive cannot revoke that
+Samsung or HyperOS UI behaviour. Once the user is already in Android's confirmation UI, Téo Studio cannot revoke that
 UI atomically against an arriving call; verify the incoming-call race on phones, and finish the call before approving.
 
 ## Offline app sharing
 
-MeshLive can hand its own APK to a nearby phone when there is no internet (a pattern also used by Briar and
+Téo Studio can hand its own APK to a nearby phone when there is no internet (a pattern also used by Briar and
 Bitchat, re-implemented from a description, with no code copied).
 
 - **Share sheet.** `AppShare` copies the installed base APK to a private cache directory and offers it through the
@@ -567,7 +567,7 @@ inspection. Reopen only after the previous group is gone; an existing group is d
 ## Device-family policy registry
 
 Phones differ in SoC, Bluetooth stack version, vendor skin and codec components, and many "it works on my phone"
-problems are stack bugs. MeshLive keeps every phone-family specific decision in one registry
+problems are stack bugs. Téo Studio keeps every phone-family specific decision in one registry
 (`DevicePolicyRegistry.entries`, built from `DevicePolicyRegistry.kt` plus the per-area files `CodecPolicy`,
 `YuvPolicy`, `BluetoothTransportPolicy`, `BackgroundPolicy`, `MemoryThermalPolicy`, `NativeCompat`, `ScanPolicy`,
 `ServiceFamilyPolicy`, `AudioPolicyEntries`, `CocPolicy`, `CameraPolicy`, `AdvertisingPolicy` and `PhyLinkPolicy`). Code that
@@ -697,7 +697,7 @@ For maintainers and packagers. Users: see [Install, update and verify](../user-g
   No flavour embeds a build time; `tools/check_reproducible_build.py` defaults to F-Droid.
 - **Deterministic version.** `versionName`/`versionCode` are literals (no date or git hash). The APK carries no Google dependency-info block (`dependenciesInfo` off). **Reproducible builds.** `python -B tools/check_reproducible_build.py build --tree-a DIR_A --tree-b DIR_B -- -PsplitAbis=true -PenableArmeabiV7a=true -PuniversalApk=false` builds the unsigned release (release key never read; build cache off; sequential; refuses to start when memory use is high) in two clean checkouts at different paths and compares every APK entry; `compare A.apk B.apk` compares two existing APKs ignoring the META-INF signature files, as F-Droid does. Result 2026-10-11 (AGP 8.13.2, Gradle 8.13, JDK 21, Windows): both ABIs bit-identical in two checkouts at different paths. The first run differed only in `libbluetooth_video_native.so`, because libopus `__FILE__`/assert strings embedded the checkout path; `app/src/main/cpp/CMakeLists.txt` now maps the libopus, libaom, app-source and build directories with `-ffile-prefix-map`. Result 2026-10-28 (AGP 9.4.1, Gradle 9.6.0, Windows): an unsigned rebuild of the public `v0.4.1-beta` tag in a fresh clone against the signed 0.4.1-beta APKs had identical native libraries, resources, zip order and zip metadata, and `apksigcopier compare` still failed for three reasons: the release was built from the private tree, whose Kotlin string constants the public export rewrites (`classes.dex`); `BuildConfig.VERSION_CODE` in `classes.dex` is the code of the variant's main output (the universal APK when it is built, otherwise armeabi-v7a), so the gradle properties must be equal; and AGP 9 wrote `META-INF/version-control-info.textproto` (the commit in a git clone, `NO_VALID_GIT_FOUND` in a worktree), now off with `vcsInfo.include = false` in the release build type. The F-Droid recipe therefore names separate fdroid-flavour assets (`MeshLive-<version>-fdroid-<abi>.apk`) in per-ABI `binary` lines with `AllowedAPKSigningKeys`; they must be built from the public tag with the recipe's gradle properties. Not yet verified: a Linux build (the F-Droid buildserver, Linux NDK) against a Windows build.
 - **Making a release.** `python tools/make_release.py` (clean tree, signing key present, fingerprint must match) writes `release/<versionName>-<versionCode>/`: the signed APKs, `SHA256SUMS`, `signing-cert.sha256`, `apksigner-certs.txt`, `SOURCE-MANIFEST.txt` and a `RELEASE-NOTES.md` template to finish by hand. Nothing is uploaded. The checklist is in [testing.md](testing.md) under "Release checklist".
-- **Application ID.** The app name is MeshLive and the application ID is `io.github.meshlive.app` (the draft
+- **Application ID.** The app name is Téo Studio and the application ID is `io.github.meshlive.app` (the draft
   F-Droid metadata is `distribution/fdroid/io.github.meshlive.app.yml`). The benchmark harness uses the same ID;
   set `MESHLIVE_APP_ID` to drive a build with another ID. The Kotlin package, `namespace`, proguard rules and the
   FileProvider authority (`${applicationId}`) need no change; `-PappId=<id>` builds a trial APK with another ID. A
@@ -777,7 +777,7 @@ Extra notes for the build steps in [building.md](building.md).
 ## Play battery settings
 
 The Play distribution has no in-app updater or package-install permission and removes the direct battery-exemption
-permission. Its FlavourBattery opens Android's battery optimisation list, with the explanation "Find MeshLive and
+permission. Its FlavourBattery opens Android's battery optimisation list, with the explanation "Find Téo Studio and
 choose Don't optimise". GitHub and F-Droid retain their direct exemption prompt and list fallback.
 
 ## Local reports

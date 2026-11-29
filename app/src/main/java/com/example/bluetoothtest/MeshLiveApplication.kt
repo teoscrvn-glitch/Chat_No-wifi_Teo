@@ -4,7 +4,7 @@ import android.app.Application
 import android.content.Context
 
 /** The process entry point: installs [CrashReports] before any screen, service or receiver runs. */
-class MeshLiveApplication : Application() {
+class Téo StudioApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         runCatching { CrashReports.install(this) }

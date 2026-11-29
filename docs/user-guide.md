@@ -1,6 +1,6 @@
 # User guide
 
-For people who use MeshLive: how to install, update and verify it, what it can do, how to use it, and common questions. Privacy is covered in [privacy.md](privacy.md).
+For people who use Téo Studio: how to install, update and verify it, what it can do, how to use it, and common questions. Privacy is covered in [privacy.md](privacy.md).
 
 - [Install, update and verify](#install-update-and-verify)
 - [Features](#features)
@@ -13,9 +13,9 @@ For people who use MeshLive: how to install, update and verify it, what it can d
 
 On Google Play: tap **[Get it on Google Play](https://play.google.com/store/apps/details?id=io.github.meshlive.app)**. Google Play installs and updates it for you. Or install the file from the releases page:
 
-1. On your phone, tap **[Download MeshLive](https://github.com/MeshLive/meshlive-android/releases/latest/download/MeshLive.apk)**.
+1. On your phone, tap **[Download Téo Studio](https://github.com/MeshLive/meshlive-android/releases/latest/download/MeshLive.apk)**.
 2. Open the file. If Android asks, allow your browser to **install unknown apps**, then tap **Install**.
-3. Open MeshLive and allow **Nearby devices** (on Android 10 and 11: **Location**), **Microphone** and, on
+3. Open Téo Studio and allow **Nearby devices** (on Android 10 and 11: **Location**), **Microphone** and, on
    Android 13 and newer, **Notifications**. It asks for the **Camera** the first time you use video.
 
 The phone must run Android 10 or newer, and both people need MeshLive. The rest of this section covers updates (automatic, inside the app, or from a friend with no internet), the file list, and how to check a download.
@@ -26,24 +26,24 @@ The phone must run Android 10 or newer, and both people need MeshLive. The rest 
 
 Install [Obtainium](https://github.com/ImranR98/Obtainium), then tap
 **[Get it on Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/MeshLive/meshlive-android)** (or add `https://github.com/MeshLive/meshlive-android` in Obtainium by hand).
-Obtainium checks the releases page for new versions and updates MeshLive for you.
+Obtainium checks the releases page for new versions and updates Téo Studio for you.
 
 #### Updates inside the app (release-page builds)
 
-MeshLive can check for a newer version itself, but only after you say yes: the first time you open it, it asks "Check for updates when online?". Until you answer yes it makes no internet request at all. With yes it asks GitHub's release API (`api.github.com`) at most once a day while you are online; GitHub sees your phone's internet address and that you asked about MeshLive, and nothing else is sent (no account, no cookie, no device or version information, no tracker). It downloads nothing until you tap, and it installs a file only if all of these hold: it is signed with the MeshLive release key that is built into the app (the fingerprint under "Verifying a release" below), it is newer than your copy, it is for your phone type, and its SHA-256 equals the one the release publishes. Android then asks you to confirm; nothing is ever installed silently or downgraded. Settings > Check for updates changes your answer (a "yes" restored from a backup onto another phone is dropped and asked again: the answer has a marker in the no-backup folder). While it is off, nothing on the Updates screen can contact GitHub. Google Play and F-Droid builds contain none of this (the store updates them) and do not ask for the install permission.
+Téo Studio can check for a newer version itself, but only after you say yes: the first time you open it, it asks "Check for updates when online?". Until you answer yes it makes no internet request at all. With yes it asks GitHub's release API (`api.github.com`) at most once a day while you are online; GitHub sees your phone's internet address and that you asked about Téo Studio, and nothing else is sent (no account, no cookie, no device or version information, no tracker). It downloads nothing until you tap, and it installs a file only if all of these hold: it is signed with the Téo Studio release key that is built into the app (the fingerprint under "Verifying a release" below), it is newer than your copy, it is for your phone type, and its SHA-256 equals the one the release publishes. Android then asks you to confirm; nothing is ever installed silently or downgraded. Settings > Check for updates changes your answer (a "yes" restored from a backup onto another phone is dropped and asked again: the answer has a marker in the no-backup folder). While it is off, nothing on the Updates screen can contact GitHub. Google Play and F-Droid builds contain none of this (the store updates them) and do not ask for the install permission.
 
 #### A friend has a newer version
 
-When two phones connect, each tells the other which MeshLive release it runs (in the signed greeting phones already exchange; never in what a phone broadcasts). On a live stream that greeting is not encrypted, so anyone listening nearby can read the release number too. If a phone this phone connected to (a call, a stream or a relay you started; a stranger who connects to you is not counted) says it runs a newer release you see a quiet note on the home screen. It is only that phone's claim: nothing is downloaded or checked until you pick a file yourself. It explains how to get the file from that phone (Settings > About and updates > Share this app on its screen, or any other way you like), and **Choose the file** checks it the same way before offering to install it. Settings > Tell me about newer versions nearby turns this off, in both directions, with one exception: while "Use Wi-Fi for faster connections" is on, your phone still tells its release on live streams and when it relays a call.
+When two phones connect, each tells the other which Téo Studio release it runs (in the signed greeting phones already exchange; never in what a phone broadcasts). On a live stream that greeting is not encrypted, so anyone listening nearby can read the release number too. If a phone this phone connected to (a call, a stream or a relay you started; a stranger who connects to you is not counted) says it runs a newer release you see a quiet note on the home screen. It is only that phone's claim: nothing is downloaded or checked until you pick a file yourself. It explains how to get the file from that phone (Settings > About and updates > Share this app on its screen, or any other way you like), and **Choose the file** checks it the same way before offering to install it. Settings > Tell me about newer versions nearby turns this off, in both directions, with one exception: while "Use Wi-Fi for faster connections" is on, your phone still tells its release on live streams and when it relays a call.
 
 #### No internet at all
 
-A friend who already has MeshLive can send it to you: in MeshLive's **Help**, they tap **Share this app** and send it with Quick Share, Nearby Share or Bluetooth. The share screen shows the APK hash and the signing-certificate hash, so you can compare them with the release page. An experimental "Share app nearby" screen serves the file over a local Wi-Fi Direct link instead.
+A friend who already has Téo Studio can send it to you: in Téo Studio's **Help**, they tap **Share this app** and send it with Quick Share, Nearby Share or Bluetooth. The share screen shows the APK hash and the signing-certificate hash, so you can compare them with the release page. An experimental "Share app nearby" screen serves the file over a local Wi-Fi Direct link instead.
 
 #### Other files
 
-On the [releases page](https://github.com/MeshLive/meshlive-android/releases): MeshLive is an
-unofficial open-source build (GPL-3.0-or-later), signed with the project's own key (Google Play delivers MeshLive with the same key). Each
+On the [releases page](https://github.com/MeshLive/meshlive-android/releases): Téo Studio is an
+unofficial open-source build (GPL-3.0-or-later), signed with the project's own key (Google Play delivers Téo Studio with the same key). Each
 release has one APK per CPU type (`MeshLive-<version>-<abi>.apk`); `MeshLive.apk` is the same file as the
 arm64-v8a one.
 
@@ -128,7 +128,7 @@ Signing certificate SHA-256 (also in each release's notes and `signing-cert.sha2
   apps on your phone that accept network connections; on a live stream that other phone can be any stranger who watches
   your stream or whose stream you watch, so keep the switch off when you stream with people you do not know. While it is
   on, anyone listening near a live stream you take part in, and the phones next to yours when it relays a call, can see
-  which MeshLive version you use. On Android 11 and 12 it also needs "Wider reach over
+  which Téo Studio version you use. On Android 11 and 12 it also needs "Wider reach over
   Wi-Fi". "Wider reach over Wi-Fi" also finds and connects to people over Wi-Fi, even when Bluetooth is blocked; it uses
   more battery. On Android 11 and 12 it finds people over Wi-Fi but connects only over Bluetooth, because the phone cannot
   check that a Wi-Fi link would use the 5 GHz band. Turning it off stops Wi-Fi discovery at once; a Wi-Fi link already open stays until its call or stream
@@ -159,7 +159,7 @@ Signing certificate SHA-256 (also in each release's notes and `signing-cert.sha2
 - **Offline app sharing.** Hand the installed APK to a nearby phone (see [No internet at all](#no-internet-at-all)).
 - **Delete everything.** Settings > Delete everything (the red row at the bottom) deletes the app's keys and data:
   type DELETE, then tap Delete everything. For a faster way, turn on Settings > Privacy > "Triple-tap to delete
-  everything" (off by default). After that, tap the word "MeshLive" at the top of the Live tab three times quickly: a
+  everything" (off by default). After that, tap the word "Téo Studio" at the top of the Live tab three times quickly: a
   3-second countdown with Undo appears, then everything is deleted. It works only on the Live tab.
 - **No tracking.** No account, no ads, no analytics, no internet connection for media.
 - **Device-family policy registry.** Known Bluetooth-stack and codec quirks are handled in one registry where each
@@ -184,7 +184,7 @@ time you use video.
   name over Bluetooth (the Wi-Fi Direct switch and Share app nearby still show the phone's own device name), and a Mac
   or PC can call you without a pairing prompt; headphones, your car and other Bluetooth devices also show "Phone".
   **Keep my name** leaves it alone. Change it any time in Settings > Privacy > Hide phone name; turning it off restores
-  your original name. If MeshLive may not use Nearby devices, the switch shows off with the reason. People updating
+  your original name. If Téo Studio may not use Nearby devices, the switch shows off with the reason. People updating
   from an older version who never chose are asked once.
 - **Keeping the app helping in the background.** On the first start a short step ("Work with the screen off")
   explains the cost and offers Android's one-tap "allow background running" dialog; "Not now" is fine and the same offer
@@ -193,15 +193,15 @@ time you use video.
   needs you: the battery allowance, the phone maker's own battery manager (with the steps for your brand), a recent phone
   update that may have reset those settings, a Bluetooth search the phone maker is pausing, and a note when Bluetooth
   itself looks stuck ("turn Bluetooth off and on"). A healthy phone shows "No background limits found".
-- **Closing the app stops calls.** You can be called only while MeshLive is running. With Allow calls on, leaving it
-  with the Home button keeps it running, and its notification says "Reachable for calls". If you swipe MeshLive away from the recent-apps
+- **Closing the app stops calls.** You can be called only while Téo Studio is running. With Allow calls on, leaving it
+  with the Home button keeps it running, and its notification says "Reachable for calls". If you swipe Téo Studio away from the recent-apps
   list, if the phone maker's battery manager stops it, or after the phone restarts, your phone stops announcing itself:
   nobody can call you, a stream you were sending, watching or passing on stops, and a call in progress is cut (the
   other person sees a lost connection, not a hang-up). Nothing tells you this has happened; the sign is that the
-  notification is gone. Open MeshLive again to be reachable.
+  notification is gone. Open Téo Studio again to be reachable.
 - **Android 10 and 11: turn Location on.** On those versions Android finds nearby phones over Bluetooth only while the
   phone's Location switch is on, and delivers results in the background only through a notification of type "location".
-  MeshLive never reads or stores where you are. If Location is off, nothing on the main screens tells you: the status
+  Téo Studio never reads or stores where you are. If Location is off, nothing on the main screens tells you: the status
   at the top right still shows "Ready" and Calls says "No one found yet". Only Settings > Advanced > Help and feedback
   says "Turn on Location so Android lets this phone find nearby phones", with a Fix button that opens Android's
   Location settings. If nobody shows up on an Android 10 or 11 phone, check the Location switch first.
@@ -222,13 +222,13 @@ time you use video.
   or Audio only (the last choice is remembered). Audio only has no camera: add an optional title, pick Voice, Low data
   or Music, tap Start, and watch the level meter and the listener count. Mute keeps the microphone open and sends
   silence, so Android's microphone indicator stays on; Pause stops the microphone; End stops the broadcast. The
-  first time, the app tells you that the livestream is public: anyone nearby with MeshLive can listen, it can be
+  first time, the app tells you that the livestream is public: anyone nearby with Téo Studio can listen, it can be
   passed on to people further away, and listeners, and anyone nearby with radio equipment, can tell it is your phone.
   The same is true of each listener's phone, and the listening screen says so ([privacy.md](privacy.md#audio-only-live-streams)). A reminder appears after 30 minutes without a listener or two hours on the
   air, and the broadcast stops five minutes after an unanswered reminder. Listeners see the broadcast under Live with a
   radio icon and "Audio only"; tapping it opens a listening screen (title, route, state, level meter, Mute, Stop,
   Block this person) that keeps playing with the screen off. The volume is your phone's media volume; the app never
-  changes it. An older MeshLive shows the row as not supported.
+  changes it. An older Téo Studio shows the row as not supported.
 - **Receive and forward.** Saved sender settings stay independent from reception. Settings "Relay video for
   others" decides, at each join, whether a viewer offers one downstream child. It is on by default
   for normal launches and pauses itself at that join below 20% battery (when not charging) or in Battery Saver.
@@ -245,7 +245,7 @@ time you use video.
   phone out of a room, not proof of who it is). A name another person gave themselves shows with a tilde, "~Rahul"; the tilde
   means they said it and nobody checked. Your own name for a contact always wins. 0.2.0-beta phones do not show these
   names, cannot read the new verification code and do not take part in the names features. If you scan the code of a
-  phone that still shows the older kind of code (MeshLive 0.3.0 or older), the contact is saved only as "Checked by
+  phone that still shows the older kind of code (Téo Studio 0.3.0 or older), the contact is saved only as "Checked by
   code": your phone does not recognise that person nearby and Contacts cannot call them. Ask them to update, then scan
   each other again.
 - **Messages (Experimental).** With Settings › Experiments › Chats (beta) on, every person in Contacts is also a conversation: the row shows the
@@ -263,7 +263,7 @@ time you use video.
   by default) and Read receipts (off; both of you must turn them on). A banner appears when something stops messages: a person who is not yet a
   contact, a safety number you still need to compare, keys that changed (nothing is sent until you compare again or accept the new keys), or
   an older app on their side. A new message gives one notification per conversation (channel "Messages" in the system settings, where you choose its sound); a locked phone shows only "New message" unless you allowed names on the lock screen, and the text appears only on an unlocked phone. Tap it to open that conversation; "Mark as read" appears when the notification showed the whole message. Android asks once for permission to show notifications. With the switch off, Contacts keeps its single contact sheet.
-- **Blocking calls.** Settings > Block unknown callers (off by default) declines, without ringing, every call from someone who is not a verified contact; it shows in Recent as "Blocked call", and the caller sees an ordinary decline. It does not stop a stranger from tying up your phone: each declined attempt keeps your phone busy for 3 to 7 seconds (so that the caller cannot tell the decline was automatic), and while it is busy nobody else can call you. Someone who keeps calling can keep you hard to reach for your real contacts; the only sign is the "Blocked call" rows in Recent. Settings > Blocked people lists everyone you blocked and unblocks them; block from a Recent row (press and hold), from a contact, or with "Decline and block" on an incoming call. A blocked person's calls are declined, their own live streams and radio are hidden from the list (a copy another phone relays can stay listed, because the list only knows who sends a stream it hears directly; opening it stops it as soon as the app knows who is sending it, and one that is playing stops too), your phone exchanges no messages with theirs, relays nothing for them and sends them none of your streams, and if they were a contact who could recognise your phone nearby, that stops too (your other contacts then recognise your phone again after your next call with each of them). A block follows the person's real ID, which a phone shows before ringing only to its verified contacts and to phones that do not hide their ID; a stranger calls under a one-time ID that changes every call, so for strangers use Block unknown callers. In plain words: blocking a person who is not your verified contact does not stop their phone from ringing yours. "Report" (in the Block dialog and on a nearby person's row) does the same as Block and also keeps the person hidden on your phone; it tells nobody, unless you then tap Tell MeshLive and send the email yourself. If you answer a stranger who turns out to be someone you blocked, the call ends within a few seconds without your camera or microphone having been on, and Recent shows a blocked call; if you call a stranger who turns out to be someone you blocked, the call ends within a few seconds before your phone shows them who you are (your name is not sent to them either). If you call someone whose phone shows it is someone you blocked, their phone rings briefly and the call then ends within a few seconds like any call that is not answered; your name, camera and microphone are not sent to them. If the saved block list can't be read, Settings and Blocked people show "Block list can't be read" with Reset: until you reset it nobody is blocked and calls ring as usual, and Reset unblocks everyone so you can block people again.
+- **Blocking calls.** Settings > Block unknown callers (off by default) declines, without ringing, every call from someone who is not a verified contact; it shows in Recent as "Blocked call", and the caller sees an ordinary decline. It does not stop a stranger from tying up your phone: each declined attempt keeps your phone busy for 3 to 7 seconds (so that the caller cannot tell the decline was automatic), and while it is busy nobody else can call you. Someone who keeps calling can keep you hard to reach for your real contacts; the only sign is the "Blocked call" rows in Recent. Settings > Blocked people lists everyone you blocked and unblocks them; block from a Recent row (press and hold), from a contact, or with "Decline and block" on an incoming call. A blocked person's calls are declined, their own live streams and radio are hidden from the list (a copy another phone relays can stay listed, because the list only knows who sends a stream it hears directly; opening it stops it as soon as the app knows who is sending it, and one that is playing stops too), your phone exchanges no messages with theirs, relays nothing for them and sends them none of your streams, and if they were a contact who could recognise your phone nearby, that stops too (your other contacts then recognise your phone again after your next call with each of them). A block follows the person's real ID, which a phone shows before ringing only to its verified contacts and to phones that do not hide their ID; a stranger calls under a one-time ID that changes every call, so for strangers use Block unknown callers. In plain words: blocking a person who is not your verified contact does not stop their phone from ringing yours. "Report" (in the Block dialog and on a nearby person's row) does the same as Block and also keeps the person hidden on your phone; it tells nobody, unless you then tap Tell Téo Studio and send the email yourself. If you answer a stranger who turns out to be someone you blocked, the call ends within a few seconds without your camera or microphone having been on, and Recent shows a blocked call; if you call a stranger who turns out to be someone you blocked, the call ends within a few seconds before your phone shows them who you are (your name is not sent to them either). If you call someone whose phone shows it is someone you blocked, their phone rings briefly and the call then ends within a few seconds like any call that is not answered; your name, camera and microphone are not sent to them. If the saved block list can't be read, Settings and Blocked people show "Block list can't be read" with Reset: until you reset it nobody is blocked and calls ring as usual, and Reset unblocks everyone so you can block people again.
 - **Transport and pairing.** LE GATT is the pairing-free default. Classic needs the two phones paired once in Android
   Bluetooth settings (a mutual bond: discovery is BLE, whose rotating private addresses only a bond can resolve, and
   Android hides a phone's own Classic address from apps), unless both phones turn on the experimental Classic without
@@ -313,14 +313,14 @@ Short chains of low-rate video are realistic; long chains of high-rate video are
 four relays in the protocol, but the call relay is experimental and off unless you turn on Settings > Experiments >
 Relayed calls (beta).
 
-**Does it work with an iPhone or a Mac?** Yes for the iPhone: MeshLive for iPhone is on the
+**Does it work with an iPhone or a Mac?** Yes for the iPhone: Téo Studio for iPhone is on the
 [App Store](https://apps.apple.com/app/id6834136798) (iOS 17 or later), and an Android phone and an iPhone call each
 other and watch each other's livestreams with their default settings. Android looks for iPhones by default ("Find
 iPhones" under Settings > Advanced > Connection); an iPhone whose app is in the background cannot be found. The Mac
 app is coming soon to the Mac App Store (until then it is a source build). Downloads for every platform:
 [meshlive.github.io](https://meshlive.github.io).
 
-**What about older MeshLive versions?** Update both phones when you can. A phone on 0.4.4 or older whose owner turned
+**What about older Téo Studio versions?** Update both phones when you can. A phone on 0.4.4 or older whose owner turned
 its private (rotating) Bluetooth ID switch off does not see a phone with this version at all, and nothing on that
 phone says why; your phone still lists it. A version from before 0.2.0-beta, or an older version with its
 identity-hiding switches off, cannot call or be called by this version. A contact added by scanning the code of a
@@ -349,7 +349,7 @@ that). LE CoC is experimental because some phone stacks have serious bugs with i
 
 ## Glossary
 
-- **GATT (Generic Attribute Profile):** Bluetooth Low Energy communication used by MeshLive by default. It works without pairing on most phones, but has lower throughput than Bluetooth Classic.
+- **GATT (Generic Attribute Profile):** Bluetooth Low Energy communication used by Téo Studio by default. It works without pairing on most phones, but has lower throughput than Bluetooth Classic.
 - **CoC (L2CAP connection-oriented channel):** a direct Bluetooth Low Energy data channel, an experimental transport in MeshLive. Support varies across phone Bluetooth stacks.
 - **Relay:** A phone that receives a call or stream and forwards it to another nearby phone.
 - **Hop:** One Bluetooth link from one phone to the next. A relay chain adds a hop each time the stream passes to another phone.
@@ -358,8 +358,8 @@ that). LE CoC is experimental because some phone stacks have serious bugs with i
 ## Contact us
 
 For questions, problems or safety concerns, tap **Settings > Contact us** to draft an email to
-**meshlive.dev@gmail.com**, with subject **MeshLive** and an empty body. After reporting someone locally,
-tap **Tell MeshLive** in the confirmation to draft an email with subject **MeshLive: report a concern**
+**meshlive.dev@gmail.com**, with subject **Téo Studio** and an empty body. After reporting someone locally,
+tap **Tell Téo Studio** in the confirmation to draft an email with subject **Téo Studio: report a concern**
 and body **What happened:**. Local reporting blocks and hides on your phone; it does not send a report
 by itself. Neither draft adds identifiers, logs or attachments. Review and send from your own email app.
 If no email app is installed, the dialog shows the address and offers **Copy**.

@@ -101,7 +101,7 @@ internal object ServiceFamilyPolicy {
         sourceStatus = PARTIAL,
         evidence = listOf("none: not measured on a screen-off relay; needs dumpsys power and timer lateness with the lock on and off"),
         confidence = MEDIUM,
-        confidenceNote = "The AOSP rule is certain; whether MeshLive timers stall without the lock, and whether OEM builds honour a " +
+        confidenceNote = "The AOSP rule is certain; whether Téo Studio timers stall without the lock, and whether OEM builds honour a " +
             "foreground-service lock, is unmeasured. A held lock does not prove the CPU stays awake. Who may flip the default " +
             "(sideload build only) is user question Q-N5.",
         reviewed = REVIEWED,

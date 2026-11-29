@@ -88,7 +88,7 @@ internal object DiagnosticsUiBackend {
 
 internal object CoreDiagnosticsUi : DiagnosticsUi {
     /** The first line of the exported block (and of the shared text): the app's current name. */
-    const val TITLE = "MeshLive diagnostics"
+    const val TITLE = "Chẩn đoán Téo Studio"
 
     override fun build(context: Context): String = buildString {
         // TODO: replace with the release patch's diagnostics builder (device_policy rules,

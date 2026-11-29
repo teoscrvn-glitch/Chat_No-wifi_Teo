@@ -1,0 +1,13 @@
+Téo Studio giúp bạn gọi điện, nhắn tin và phát trực tiếp với những người ở gần.
+
+TÍNH NĂNG
+• Gọi thoại và gọi video qua Bluetooth.
+• Nhắn tin, gửi ảnh và tin nhắn thoại cho liên hệ đã xác minh.
+• Phát trực tiếp video hoặc âm thanh cho những người ở gần.
+• Chuyển tiếp buổi phát trực tiếp qua các điện thoại hỗ trợ.
+• Không cần tài khoản.
+
+LƯU Ý
+• Hai điện thoại cần ở trong phạm vi kết nối phù hợp.
+• Bluetooth, camera và micrô cần được cấp quyền khi sử dụng tính năng tương ứng.
+• Một số tính năng Wi-Fi là tùy chọn và có thể cần quyền bổ sung.

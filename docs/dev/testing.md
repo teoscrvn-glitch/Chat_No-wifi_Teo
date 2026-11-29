@@ -2,7 +2,7 @@
 
 *Engineering log and process for contributors; you do not need it to use or build the app.*
 
-This is the contributor guide to testing MeshLive: what you can check without a phone, what the acceptance gates
+This is the contributor guide to testing Téo Studio: what you can check without a phone, what the acceptance gates
 mean, how to set up two or more Android phones of your own, how to run and read the benchmark suite, and how to
 make a release. It is written for someone who owns a few phones and a computer, not a lab.
 

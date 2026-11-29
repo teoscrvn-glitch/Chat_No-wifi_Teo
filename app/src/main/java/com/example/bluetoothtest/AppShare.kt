@@ -316,7 +316,7 @@ internal object AppShare {
 
     /** The text some targets attach next to the file, so the receiver can compare fingerprints. */
     internal fun shareText(info: AppApkInfo, format: AppShareFormat): String = buildString {
-        append("MeshLive ${info.versionName} (${info.versionCode}). ")
+        append("Téo Studio ${info.versionName} (${info.versionCode}). ")
         append("APK SHA-256 ${info.apkSha256}. ")
         append("Signing certificate SHA-256 ${info.signingCertSha256.joinToString(" / ")}.")
         if (format == AppShareFormat.ZIP_RENAMED) append(" Rename the received file to end in .apk before installing.")

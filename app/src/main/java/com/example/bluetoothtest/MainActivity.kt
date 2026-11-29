@@ -5924,7 +5924,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    /** The phone reads "Phone" and MeshLive has no own name saved to restore (NeutralBluetoothName.needsOwnName). */
+    /** The phone reads "Phone" and Téo Studio has no own name saved to restore (NeutralBluetoothName.needsOwnName). */
     private fun needsOwnBluetoothName(): Boolean =
         canRenameAdapter() && bluetoothAdapter?.isEnabled == true &&
             NeutralBluetoothName.needsOwnName(
@@ -6346,7 +6346,7 @@ class MainActivity : AppCompatActivity() {
         if (BuildConfig.DEBUG) Log.i(
             "BluetoothVideo",
             "BENCHMARK meet_scan: start | codeRdi=${payload.rdi.toHexKey()} | searchMs=$searchMs | limitMs=$limitMs | " +
-                "filter=${if (ScanFilterFallback.softwareFor(DebugTunables.meetSoftwareFilter)) "software" else "hardware"}",
+                "filter=${if (ScanFilterFallback.softwareFor(DebugTunables.meetSoftwareFilter)) "phần mềm" else "phần cứng"}",
         )
         listener.onSearching()
         startMeetDiscovery(adapter, payload, searchMs + 2_000L)
@@ -7359,11 +7359,11 @@ class MainActivity : AppCompatActivity() {
     private fun updateSettingsLabels() {
         val measured = measuredBitrateCeilingKbps()
         val limitLabel = when {
-            measured == null -> "${outgoingTransport.maxVideoBitrateKbps} kbps max until this phone measures the link"
-            settings.bitRate / 1_000 > measured -> "above the $measured kbps this phone measured; may stall"
-            else -> "this phone measured up to $measured kbps"
+            measured == null -> "tối đa ${outgoingTransport.maxVideoBitrateKbps} kbps cho đến khi điện thoại đo được kết nối"
+            settings.bitRate / 1_000 > measured -> "cao hơn mức $measured kbps điện thoại đo được; có thể bị đứng"
+            else -> "điện thoại này đo được tối đa $measured kbps"
         }
-        bitrateText.text = "Broadcast video bitrate: ${settings.bitRate / 1_000} kbps ($limitLabel)" +
+        bitrateText.text = "Bitrate video phát trực tiếp: ${settings.bitRate / 1_000} kbps ($limitLabel)" +
             (manualStarvationWarning()?.let { "\n$it" } ?: "")
         if (::streamSummaryText.isInitialized) updateStreamSummary()
         if (::capabilityText.isInitialized) updateDeviceCapabilities()
@@ -7374,7 +7374,7 @@ class MainActivity : AppCompatActivity() {
         if (!::privateCallProfileSummary.isInitialized) return
         val selectedCodec = codecs.getOrNull(codecSpinner.selectedItemPosition)
         if (selectedCodec == null) {
-            privateCallProfileSummary.text = "No compatible private-call video encoder on this phone."
+            privateCallProfileSummary.text = "Điện thoại này không có bộ mã hóa video tương thích cho cuộc gọi riêng tư."
             return
         }
         val fingerprint = privateCallStackFingerprint()
@@ -7393,12 +7393,12 @@ class MainActivity : AppCompatActivity() {
             legacyLowDelay = DebugTunables.callLegacyLowDelay,
         )
         privateCallProfileSummary.text =
-            "Selected video: ${VideoCodecMap.label(selectedCodec.protocolId)} | " +
+            "Video đã chọn: ${VideoCodecMap.label(selectedCodec.protocolId)} | " +
                 "${settings.resolution.width}x${settings.resolution.height} @ ${settings.fps} FPS | " +
                 "${settings.bitRate / 1_000} kbps | ${receiverPlaybackDelay.delayMs} ms buffer\n" +
-                "Call on this phone: ${privateCallProfileLabel(callSettings, audioBitRate, callCodec, playback)} " +
+                "Cuộc gọi trên điện thoại này: ${privateCallProfileLabel(callSettings, audioBitRate, callCodec, playback)} " +
                 "(${playback.delayMs} ms buffer)\n" +
-                "The other phone may require a different profile, shown during the call."
+                "Điện thoại bên kia có thể cần cấu hình khác; thông tin sẽ hiển thị trong cuộc gọi."
     }
 
     private fun privateCallProfileLabel(
@@ -7417,33 +7417,33 @@ class MainActivity : AppCompatActivity() {
         if (!::capabilityText.isInitialized) return
         val codec = codecs.getOrNull(codecSpinner.selectedItemPosition)
         if (codec == null) {
-            capabilityText.text = "No AV1 or VP9 encoder"
+            capabilityText.text = "Không có bộ mã hóa AV1 hoặc VP9"
             return
         }
         val selectedMode = selectedDeviceMode()
         capabilityText.text = buildList {
             add(
-                "Camera input: " + when {
-                    codec.usesSurfaceInput -> "direct surface"
-                    codec.backend == VideoEncoderBackend.NATIVE_LIBAOM -> "YUV to native libaom"
-                    codec.backend == VideoEncoderBackend.NATIVE_LIBVPX -> "YUV to native libvpx"
-                    else -> "YUV copy (native size)"
+                "Nguồn camera: " + when {
+                    codec.usesSurfaceInput -> "bề mặt trực tiếp"
+                    codec.backend == VideoEncoderBackend.NATIVE_LIBAOM -> "YUV sang libaom native"
+                    codec.backend == VideoEncoderBackend.NATIVE_LIBVPX -> "YUV sang libvpx native"
+                    else -> "Sao chép YUV (kích thước gốc)"
                 },
             )
             if (deviceModes.isEmpty()) {
-                add("Native modes: none at ${settings.bitRate / 1_000} kbps")
+                add("Chế độ native: không có ở ${settings.bitRate / 1_000} kbps")
             } else {
                 val smallest = deviceModes.first().resolution
                 val largest = deviceModes.last().resolution
                 add(
-                    "Native sizes: ${deviceModes.size} " +
+                    "Kích thước native: ${deviceModes.size} " +
                         "(${smallest.width}×${smallest.height} to ${largest.width}×${largest.height})",
                 )
             }
             selectedMode?.let { mode ->
                 add("FPS: ${mode.fpsOptions.joinToString(" / ")}")
                 mode.encoderFpsEstimate?.let { estimate ->
-                    add("OEM codec estimate: %.0f-%.0f FPS".format(estimate.lower, estimate.upper))
+                    add("Ước tính codec của nhà sản xuất: %.0f-%.0f FPS".format(estimate.lower, estimate.upper))
                 }
             }
         }.joinToString("\n")
@@ -7459,12 +7459,12 @@ class MainActivity : AppCompatActivity() {
         )
         val budgetKbps = LinkCapacity.budgetKbps(outgoingTransport, LinkLoadKind.FAN_OUT, estimate.perLinkKbps)
         val relayBudgetKbps = LinkCapacity.budgetKbps(outgoingTransport, LinkLoadKind.RELAY, estimate.perLinkKbps)
-        streamSummaryText.text = "Bandwidth/stream: ~%.0f kbps\n".format(estimate.perLinkKbps) +
+        streamSummaryText.text = "Băng thông/luồng: ~%.0f kbps\n".format(estimate.perLinkKbps) +
             "Video: ${settings.bitRate / 1_000} kbps\n" +
-            "Mode: ${settings.resolution.width}×${settings.resolution.height} @ ${settings.fps} FPS\n" +
-            "This phone on ${outgoingTransport.shortLabel}: ~%.0f kbps total, ".format(budgetKbps) +
+            "Chế độ: ${settings.resolution.width}×${settings.resolution.height} @ ${settings.fps} FPS\n" +
+            "Điện thoại này qua ${outgoingTransport.shortLabel}: tổng ~%.0f kbps, ".format(budgetKbps) +
             "${(budgetKbps / estimate.perLinkKbps).toInt()} viewer link(s), " +
-            (if (relayFits(relayBudgetKbps, estimate.perLinkKbps)) "can relay" else "cannot relay") +
+            (if (relayFits(relayBudgetKbps, estimate.perLinkKbps)) "có thể chuyển tiếp" else "không thể chuyển tiếp") +
             (WifiCoexistence.advice()?.let { "\n$it" } ?: "")
         if (::homeConfigurationSummary.isInitialized) {
             homeConfigurationSummary.text =
@@ -7480,13 +7480,13 @@ class MainActivity : AppCompatActivity() {
         codecSpinner.adapter = ArrayAdapter(
             this,
             android.R.layout.simple_spinner_dropdown_item,
-            codecs.map(VideoCodec::displayName).ifEmpty { listOf("No compatible AV1 or VP9 encoder") },
+            codecs.map(VideoCodec::displayName).ifEmpty { listOf("Không có bộ mã hóa AV1 hoặc VP9 tương thích") },
         )
         codecs.indexOfFirst { it.encoderName == selectedEncoder }
             .takeIf { it >= 0 }
             ?.let(codecSpinner::setSelection)
         decoderSupportText.text = decoders.joinToString("\n") { decoder ->
-            "${decoder.codecName} - ${if (decoder.hardwareAccelerated) "hardware" else "software"}"
+            "${decoder.codecName} - ${if (decoder.hardwareAccelerated) "phần cứng" else "phần mềm"}"
         }.ifEmpty { "No compatible AV1 or VP9 decoder" }
         refreshRateControlPicker()
         refreshVideoModes()
@@ -11032,14 +11032,14 @@ class MainActivity : AppCompatActivity() {
             return
         }
         val options = buildList<Pair<String, () -> Unit>> {
-            if (IntercomFeatures.current.voiceCalls) add("Voice call" to { startOutgoingPrivateCall(peer, CallType.VOICE) })
-            add("Video call" to { startOutgoingPrivateCall(peer, CallType.VIDEO) })
-            add("Exchange messages" to { startOutgoingPrivateCall(peer, messageSync = true) })
+            if (IntercomFeatures.current.voiceCalls) add("Gọi thoại" to { startOutgoingPrivateCall(peer, CallType.VOICE) })
+            add("Gọi video" to { startOutgoingPrivateCall(peer, CallType.VIDEO) })
+            add("Trao đổi tin nhắn" to { startOutgoingPrivateCall(peer, messageSync = true) })
         }
         androidx.appcompat.app.AlertDialog.Builder(this)
             .setTitle(name)
             .setItems(options.map { it.first }.toTypedArray()) { _, which -> options[which].second() }
-            .setNegativeButton("Cancel", null)
+             .setNegativeButton(R.string.action_cancel, null)
             .showTracked()
     }
 

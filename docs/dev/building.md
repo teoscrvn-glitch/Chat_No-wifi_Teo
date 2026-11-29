@@ -1,6 +1,6 @@
 # Building from source
 
-For developers: how to build MeshLive and run its tests. Flavours, toolchain pins and dependency updates are in the [build notes](architecture.md#build-notes); releases and signing are under [Distribution and releases](architecture.md#distribution-and-releases).
+For developers: how to build Téo Studio and run its tests. Flavours, toolchain pins and dependency updates are in the [build notes](architecture.md#build-notes); releases and signing are under [Distribution and releases](architecture.md#distribution-and-releases).
 
 ## Requirements
 

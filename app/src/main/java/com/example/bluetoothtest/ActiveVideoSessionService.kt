@@ -55,7 +55,7 @@ class ActiveVideoSessionService : Service() {
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val notification = if (audioMode == AudioLiveServiceMode.LISTEN) buildListenNotification(pendingIntent) else NotificationCompat.Builder(this, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_stat_meshlive)
+            .setSmallIcon(R.drawable.ic_stat_teostudio)
             .setContentTitle(getString(R.string.session_notification_title))
             .setContentText(
                 NotificationPrivacy.sessionContentText(
@@ -93,13 +93,13 @@ class ActiveVideoSessionService : Service() {
                 }
             }
             .let { builder ->
-                // Lock screen: "MeshLive / Active" only (NotificationPrivacy) unless the user opted in to names there.
+                // Lock screen: "Téo Studio / Active" only (NotificationPrivacy) unless the user opted in to names there.
                 NotificationPrivacy.apply(
                     builder,
                     this,
                     CHANNEL_ID,
                     if (audioMode == AudioLiveServiceMode.BROADCAST) NotificationKind.AUDIO_BROADCAST else NotificationKind.SESSION,
-                    R.drawable.ic_stat_meshlive,
+                    R.drawable.ic_stat_teostudio,
                     peerNamesOptIn = peerName != null && audioMode != AudioLiveServiceMode.BROADCAST &&
                         NotificationPrivacy.showPeerNames(this),
                 )
@@ -213,14 +213,14 @@ class ActiveVideoSessionService : Service() {
      */
     private fun buildListenNotification(contentIntent: PendingIntent): android.app.Notification {
         val publicVersion = android.app.Notification.Builder(this, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_stat_meshlive)
+            .setSmallIcon(R.drawable.ic_stat_teostudio)
             .setContentTitle(NotificationPrivacy.PUBLIC_TITLE)
             .setContentText(NotificationPrivacy.publicText(NotificationKind.AUDIO_LISTEN))
             .build()
         val style = android.app.Notification.MediaStyle().setShowActionsInCompactView(0, 1)
         AudioLiveMediaSession.token?.let(style::setMediaSession)
         return android.app.Notification.Builder(this, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_stat_meshlive)
+            .setSmallIcon(R.drawable.ic_stat_teostudio)
             .setContentTitle(getString(R.string.audio_live_notification_listening))
             .setContentIntent(contentIntent)
             .setOngoing(true)

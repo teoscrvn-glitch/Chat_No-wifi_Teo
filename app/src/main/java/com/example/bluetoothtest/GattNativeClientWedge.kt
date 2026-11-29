@@ -8,7 +8,7 @@ import android.os.SystemClock
  * control arm is `test_gatt_native_wedge_guard=false`). After hours of use the Realme RMX5256 (MediaTek MT6835,
  * Android 16, Realme UI) Bluetooth stack logs `bta_gattc_process_api_open: No resources to open a new connection` and
  * fails every new central GATT or LE CoC connect within about 50 ms with status 128 (GATT_NO_RESOURCES) while neither
- * MeshLive nor the framework holds a GATT client. Only a Bluetooth restart clears it; the peripheral role keeps working.
+ * Téo Studio nor the framework holds a GATT client. Only a Bluetooth restart clears it; the peripheral role keeps working.
  * The generic pool back-off ([GattPoolBackoff]) raises the restart guidance only after three back-off steps (1 s, 2 s
  * and 4 s apart), which one failed call (an attempt and its retry about 100 ms apart) never reaches.
  *

@@ -4,7 +4,7 @@
 libvpx VP9 encoder in Automatic (Design VX, `prefer_libvpx`) and a new start-of-session rule, `codec_power_aware`.
 - Calls: hardware AV1 > hardware HEVC > hardware VP9 > libvpx VP9 > hardware H.264 > libaom AV1 > Android's software
   encoders, filtered by what the peer decodes (the family VP9 and peer "prefers VP9" rules are unchanged).
-- Streams (open question Q-HC1, option A): hardware VP9 goes ahead of hardware HEVC because every MeshLive platform
+- Streams (open question Q-HC1, option A): hardware VP9 goes ahead of hardware HEVC because every Téo Studio platform
   decodes VP9 without an add-on: hardware AV1 > hardware VP9 > hardware HEVC > libvpx VP9 > hardware H.264 > libaom.
   Q-HC1 A ranks hardware VP9, not software VP9, above HEVC: as in the original Design HC order, libvpx stays below
   every hardware AV1, VP9 and HEVC encoder. A whole stream at about 4x the CPU (ASUS: hardware HEVC 29% and +1.0 C

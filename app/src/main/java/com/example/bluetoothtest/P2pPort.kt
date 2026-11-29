@@ -9,7 +9,7 @@ internal sealed class P2pResult {
     object Denied : P2pResult() // SecurityException
     object BadConfig : P2pResult() // IllegalArgumentException / UnsupportedOperationException / IllegalStateException from the Builder
 
-    /** Root note (c): API 29-32 and MeshLive not visible; refused before any platform call (local BUSY, no retry). */
+    /** Root note (c): API 29-32 and Téo Studio not visible; refused before any platform call (local BUSY, no retry). */
     object NotVisible : P2pResult()
 }
 

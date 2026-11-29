@@ -7,7 +7,7 @@ import androidx.core.app.NotificationCompat
  * Lock-screen notification privacy (research catalog P10b, 2026-10-10; names rule Q16-A, 2026-10-11).
  *
  * Every call/stream notification is VISIBILITY_PRIVATE with a public version that names only the app,
- * so a secure lock screen shows "MeshLive / Incoming call" and nothing else. The full version,
+ * so a secure lock screen shows "Téo Studio / Cuộc gọi đến" and nothing else. The full version,
  * which Android shows only on an unlocked phone, carries the caller's name. The user can allow names on
  * the lock screen too ([showPeerNames]: Settings > Features, preference [KEY_PEER_NAMES]; DEBUG
  * `test_lock_screen_peer_names`): the incoming-call alert is then VISIBILITY_PUBLIC. The call screen

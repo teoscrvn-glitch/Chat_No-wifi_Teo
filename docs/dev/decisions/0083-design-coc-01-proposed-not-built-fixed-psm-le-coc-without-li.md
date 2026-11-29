@@ -11,7 +11,7 @@ fresh ACL" sequence is needed (the stack drops the ACL about 1 s after the last 
 
 **What it would remove for an Android 16 pair.** The GATT PSM read and the control link behind it, the fresh-ACL timing
 dance, and one connection setup round (about 1-3 s of setup and a source of 133 failures). An unencrypted LE CoC is not a
-loss of confidentiality here: MeshLive's own handshake and AES-256-GCM records already protect every byte, and the
+loss of confidentiality here: Téo Studio's own handshake and AES-256-GCM records already protect every byte, and the
 Android-level link key is not relied on (PRIVACY "No authenticated radio link on LE").
 
 **What it needs (why it is not a drop-in).** (1) Discovery must say that a phone listens on the fixed PSM without a

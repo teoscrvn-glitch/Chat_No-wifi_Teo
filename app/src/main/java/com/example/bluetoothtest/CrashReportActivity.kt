@@ -6,7 +6,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 /**
- * The next-launch prompt of [CrashReports]: "MeshLive closed unexpectedly. Share a crash report?". MainActivity hands
+ * The next-launch prompt of [CrashReports]: "Téo Studio closed unexpectedly. Share a crash report?". MainActivity hands
  * over here before it opens any radio, camera or service, so a crash during MainActivity's own start cannot hide the
  * prompt. Every answer marks the report as shown and continues to MainActivity; Share opens the chooser with Export
  * diagnostics (which includes the report) on top of it.

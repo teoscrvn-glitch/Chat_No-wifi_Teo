@@ -4,7 +4,7 @@ import android.content.Intent
 import android.os.Bundle
 
 /**
- * MainActivity is exported (launcher), so any app can start it with extras. An extra of a Parcelable class MeshLive
+ * MainActivity is exported (launcher), so any app can start it with extras. An extra of a Parcelable class Téo Studio
  * does not have makes the first extras read throw (BadParcelableException, a RuntimeException) and would crash the
  * app on demand (platform audit P1, 2026-10-21). Unparcel once up front; on failure the launch continues with no
  * extras, which is a plain launch.

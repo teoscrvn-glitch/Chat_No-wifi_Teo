@@ -12,11 +12,11 @@
 
 **How other systems discover routes (sources).**
 
-| System | Discovery | What MeshLive takes from it |
+| System | Discovery | What Téo Studio takes from it |
 | --- | --- | --- |
 | AODV (IETF RFC 3561) | Reactive: a route request (RREQ) is flooded with a TTL and an expanding-ring search (section 6.4); the destination or a node with a fresh route unicasts a route reply (RREP) back; routes are cached with a lifetime; requests are rate limited (`RREQ_RATELIMIT`, 10 per second). | Search only when asked; keep only a short-lived route memory; rate-limit requests. |
 | DSR (IETF RFC 4728) | Reactive: the request accumulates the path; the source caches complete routes and chooses among them. | The caller, not the network, chooses which first hop to try next. |
-| Bluetooth Mesh Protocol 1.1, directed forwarding (Bluetooth SIG) | Path discovery on demand (Path Request flooded among directed-forwarding relays, Path Reply returned along the path), added on top of the managed flooding of Mesh 1.0 to cut its interference and energy cost; every node shares a network key. | On-demand paths save radio time; per-hop authentication by a shared network key does not exist here (MeshLive authenticates each link by identity). |
+| Bluetooth Mesh Protocol 1.1, directed forwarding (Bluetooth SIG) | Path discovery on demand (Path Request flooded among directed-forwarding relays, Path Reply returned along the path), added on top of the managed flooding of Mesh 1.0 to cut its interference and energy cost; every node shares a network key. | On-demand paths save radio time; per-hop authentication by a shared network key does not exist here (Téo Studio authenticates each link by identity). |
 | Meshtastic 2.6 (managed flooding, next-hop routing for direct messages) | Floods first, learns the next hop from the reply, falls back to flooding per hop; backward compatible, so a mesh can be updated in part. | Per-hop fallback and mixed-version tolerance. |
 | Bitchat (whitepaper) | TTL 7 flooding with a seen-set; signed announcements carrying up to 10 neighbour IDs give each node a 60 s topology map; source routing when a confirmed path exists, flooding otherwise; stable peer IDs (rotation is listed as future work). | A topology map is proactive state on air; flooding exposes every request. Not adopted. |
 | Briar (Bramble protocols) | No multi-hop discovery: a device syncs only with its own contacts over Bluetooth, Wi-Fi or Tor. | The privacy floor: nothing about a contact is broadcast to strangers. |

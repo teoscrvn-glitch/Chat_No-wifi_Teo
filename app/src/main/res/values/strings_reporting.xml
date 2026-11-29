@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="report_action">Report</string>
-    <string name="hide_livestream">Hide this livestream</string>
-    <string name="report_done">Blocked and hidden on this phone.</string>
-    <string name="report_tell_meshlive">Tell MeshLive</string>
-    <string name="contact_us">Contact us</string>
-    <string name="contact_us_subtitle">Questions, problems or safety concerns</string>
+    <string name="report_action">Báo cáo</string>
+    <string name="hide_livestream">Ẩn buổi phát trực tiếp</string>
+    <string name="report_done">Đã chặn và ẩn trên điện thoại này.</string>
+    <string name="report_tell_teostudio">Gửi phản hồi cho Téo Studio</string>
+    <string name="contact_us">Liên hệ</string>
+    <string name="contact_us_subtitle">Câu hỏi, sự cố hoặc vấn đề an toàn</string>
     <string name="contact_email" translatable="false">meshlive.dev@gmail.com</string>
 </resources>

@@ -14,7 +14,7 @@ import java.util.concurrent.atomic.AtomicBoolean
  * them off). 2026-10-21: a public report said the app force-closes on a Redmi Note 13 Pro 5G (Android 16, HyperOS 3)
  * and there was no stack trace to read: Android's own exit record ([ProcessExitReport]) names a crash but carries no
  * Java trace. An uncaught exception now leaves a short, scrubbed report in the app's private files; the next launch asks
- * "MeshLive closed unexpectedly. Share a crash report?" ([CrashReportActivity]) and Export diagnostics includes it for
+ * "Téo Studio closed unexpectedly. Share a crash report?" ([CrashReportActivity]) and Export diagnostics includes it for
  * [KEEP_MS]. Nothing is sent anywhere by the app.
  *
  * What a report holds: exception classes, scrubbed messages, stack frames (code locations), the thread name, the app

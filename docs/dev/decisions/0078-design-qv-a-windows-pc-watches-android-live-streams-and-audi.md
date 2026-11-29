@@ -344,7 +344,7 @@ R1 yes; R2 partly (cadence); R3 partly (V8 has no pass bound; the Android cap is
    - `LogicalStreamTarget.matches` compares the whole summary byte, and `ReceiverStreamForwarder` (about line 207) rebuilds a forwarded offer's summary without that bit. A direct offer and its forwarded copies would then stop matching, which breaks reconnect and route recovery on every current viewer.
    - The bit would also be a stable "Find PCs on" fingerprint.
 
-   Instead the PC uses a timeout. After two unanswered 15 s requests to the same logical stream, the row says "Couldn't join. Update MeshLive on that phone, and turn on Find PCs." The request keeps running in the background while the row stays open. A later admission clears the text.
+   Instead the PC uses a timeout. After two unanswered 15 s requests to the same logical stream, the row says "Couldn't join. Update Téo Studio on that phone, and turn on Find PCs." The request keeps running in the background while the row stays open. A later admission clears the text.
 
 ### (b) PC as source (Go live from Windows)
 

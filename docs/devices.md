@@ -1,8 +1,8 @@
 # Device compatibility
 
-For users and testers: which phones MeshLive has been tested on, and how it went. The app needs Android 10 or newer.
+For users and testers: which phones Téo Studio has been tested on, and how it went. The app needs Android 10 or newer.
 
-MeshLive is in **beta**: it has been tested on seven phones from Samsung, Xiaomi, ASUS and OPPO (Android 10 to 16) and with a first iPhone, and results vary by phone pair. Do not rely on it where your safety depends on it.
+Téo Studio is in **beta**: it has been tested on seven phones from Samsung, Xiaomi, ASUS and OPPO (Android 10 to 16) and with a first iPhone, and results vary by phone pair. Do not rely on it where your safety depends on it.
 
 ## Reference phones
 

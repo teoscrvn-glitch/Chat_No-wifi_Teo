@@ -1,12 +1,4 @@
-# CodeQL code scanning.
-#
-# Java/Kotlin runs with `build-mode: none`: CodeQL reads the sources without compiling them. A full build
-# of this project needs the Android SDK, NDK 28.2.13676358, CMake, Perl and two downloaded native source
-# trees (libaom, libopus), which is too heavy and fragile for a free CI runner, and the scan only needs the
-# Kotlin/Java app code. Consequence: the C/C++ native code (libaom/libopus bridge) is NOT analysed, and
-# `none` mode has less precise data flow than a built analysis. Python (host tools) is scanned too.
-# If a repository-level "default setup" for code scanning is ever enabled, disable it first: the two
-# configurations conflict.
+# CodeQL scanning for Android Java/Kotlin and Python tooling.
 name: CodeQL
 
 on:
@@ -24,8 +16,9 @@ jobs:
   analyze:
     name: Analyze (${{ matrix.language }})
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     permissions:
-      security-events: write  # upload results
+      security-events: write
       contents: read
       actions: read
     strategy:
@@ -33,22 +26,56 @@ jobs:
       matrix:
         include:
           - language: java-kotlin
-            build-mode: none
+            build-mode: manual
           - language: python
             build-mode: none
     steps:
       - name: Check out the repository
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        uses: actions/checkout@v4
         with:
           persist-credentials: false
 
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@24c54180a607b1449ed407dd24f251e4e9147c8d # v4.38.3
+        uses: github/codeql-action/init@v4
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
 
+      - name: Set up JDK 21
+        if: matrix.language == 'java-kotlin'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Android SDK
+        if: matrix.language == 'java-kotlin'
+        uses: android-actions/setup-android@v4
+
+      - name: Install Android SDK packages
+        if: matrix.language == 'java-kotlin'
+        run: |
+          sdkmanager "platform-tools" "platforms;android-36" "ndk;28.2.13676358" "cmake;3.22.1"
+
+      - name: Set up Python for native source preparation
+        if: matrix.language == 'java-kotlin'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch pinned native sources
+        if: matrix.language == 'java-kotlin'
+        run: python tools/fetch_native_sources.py
+
+      - name: Grant Gradle execute permission
+        if: matrix.language == 'java-kotlin'
+        run: chmod +x ./gradlew
+
+      - name: Build Android app for CodeQL
+        if: matrix.language == 'java-kotlin'
+        run: ./gradlew --no-daemon :app:assembleGithubDebug
+
       - name: Analyze
-        uses: github/codeql-action/analyze@24c54180a607b1449ed407dd24f251e4e9147c8d # v4.38.3
+        uses: github/codeql-action/analyze@v4
         with:
           category: "/language:${{ matrix.language }}"

@@ -236,7 +236,7 @@ internal object MissedCallNotification {
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val builder = NotificationCompat.Builder(app, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_stat_meshlive)
+            .setSmallIcon(R.drawable.ic_stat_teostudio)
             .setContentTitle(text(app, title(name, count)))
             .setCategory(NotificationCompat.CATEGORY_MISSED_CALL)
             .setWhen(System.currentTimeMillis())
@@ -256,7 +256,7 @@ internal object MissedCallNotification {
             )
         }
         val notification = NotificationPrivacy.apply(
-            builder, app, CHANNEL_ID, NotificationKind.MISSED_CALL, R.drawable.ic_stat_meshlive, NotificationPrivacy.showPeerNames(app),
+            builder, app, CHANNEL_ID, NotificationKind.MISSED_CALL, R.drawable.ic_stat_teostudio, NotificationPrivacy.showPeerNames(app),
         ).build()
         runCatching { manager.notify(tag, NOTIFICATION_ID, notification) }
             .onSuccess {

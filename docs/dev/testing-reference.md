@@ -313,7 +313,7 @@ mapping, and validated detector tolerances. Until then it remains UNMEASURED.
 4. Check the Wi-Fi band. 2.4 GHz Wi-Fi roughly halved Bluetooth throughput on one reference phone (M31 GATT about 0.4
    Mbps against about 0.9 Mbps with Wi-Fi off). Each preflight records the participants' Wi-Fi band as a radio
    condition; report it with your results and check it before blaming the hardware.
-5. Close other apps that use the camera, microphone or Bluetooth, and make sure no stale MeshLive process is running
+5. Close other apps that use the camera, microphone or Bluetooth, and make sure no stale Téo Studio process is running
    on a phone you are not testing (isolated cases check this for every registered phone).
 6. Do not attach photos or screenshots of other people to results. For live Camera2 tests point the camera at a
    controlled, non-private target such as a chart or a moving object.
@@ -328,7 +328,7 @@ cp tools/benchmark_devices.example.json tools/benchmark_devices.json
 
 Edit the copy: one entry per phone under `devices`, keyed by an alias (lower case, for example `pixel_a`), with the
 phone's adb `serial` (`adb devices`; the mDNS name for wireless debugging) and its `node_prefix`, the first 12 hex digits
-of the phone's MeshLive node ID. The app shows the node ID and logs it as `BENCHMARK call available: node=...`; the
+of the phone's Téo Studio node ID. The app shows the node ID and logs it as `BENCHMARK call available: node=...`; the
 capability export below records `node_prefix` too. The example's values are placeholders. Aliases must match the
 scope (`tools/benchmark_scope.json`) and `tools/device_policy_registry.json`, so add your own alias to both when you add a
 phone. Reinstalling with data cleared creates a new identity, so refresh the prefix after an uninstall or reset. A registry entry is never proof that a phone is available; preflight checks it every run.
@@ -487,7 +487,7 @@ blocked case. A bundle can select original case IDs without copying them:
 
 An explicitly empty `case_ids` selects nothing and blocks an empty run. Generated bundles mark cases concurrent;
 causal bundles declare them isolated. Isolated cases also check that every registered non-participant is reachable and
-has no MeshLive process; an unknown quiet state blocks.
+has no Téo Studio process; an unknown quiet state blocks.
 
 - `--defer-analysis` does the phone work, capture and cleanup, then exits with each case marked `PENDING_ANALYSIS`
   (neither scored nor passed). Start the next suite on the freed phones and score in the background with

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Design QL revision 2: consent at the scan, a plain result and Call now (VerifyContactActivity, ql_consent_ui). -->
 <resources>
-    <string name="ql_consent_checkbox">Let %1$s\'s phone recognise yours nearby</string>
-    <string name="ql_consent_line">You can then call each other from Contacts. Turn off to stay unrecognised; you can still call from Nearby.</string>
-    <string name="ql_result_recognised">%1$s added. You can call them from Contacts when they\'re nearby.</string>
-    <string name="ql_result_declined">%1$s added. Nearby recognition is off. To call, find each other in Nearby.</string>
-    <string name="ql_result_not_finished">%1$s added, but your phones didn\'t finish recognising each other. Scan each other\'s codes again, or call once from Nearby.</string>
-    <string name="ql_result_one_scan">Show them your code so you can call each other from Contacts.</string>
-    <string name="ql_call_now">Call now</string>
-    <string name="ql_visibility_off_warning">Contacts will need to call you or scan your code again to find you nearby.</string>
+    <string name="ql_consent_checkbox">Cho phép điện thoại của %1$s nhận diện điện thoại của bạn khi ở gần</string>
+    <string name="ql_consent_line">Sau đó hai bạn có thể gọi cho nhau từ Danh bạ. Tắt tùy chọn này để không bị nhận diện; bạn vẫn có thể gọi từ mục Ở gần.</string>
+    <string name="ql_result_recognised">Đã thêm %1$s. Bạn có thể gọi cho họ trong Danh bạ khi họ ở gần.</string>
+    <string name="ql_result_declined">Đã thêm %1$s. Nhận diện ở gần đang tắt. Để gọi, hãy tìm nhau trong mục Ở gần.</string>
+    <string name="ql_result_not_finished">Đã thêm %1$s, nhưng hai điện thoại chưa hoàn tất nhận diện nhau. Hãy quét lại mã của nhau hoặc gọi một lần từ mục Ở gần.</string>
+    <string name="ql_result_one_scan">Hãy hiển thị mã của bạn để hai người có thể gọi cho nhau từ Danh bạ.</string>
+    <string name="ql_call_now">Gọi ngay</string>
+    <string name="ql_visibility_off_warning">Các liên hệ sẽ cần gọi cho bạn hoặc quét lại mã của bạn để tìm thấy bạn ở gần.</string>
 </resources>

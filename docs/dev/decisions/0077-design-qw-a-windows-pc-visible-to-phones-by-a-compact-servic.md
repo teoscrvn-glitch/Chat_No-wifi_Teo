@@ -8,7 +8,7 @@
 2. The same provider with `ServiceData` starts. It reports `Aborted`, then `StartedWithoutAllAdvertisementData` (status 4). It did this with a 22-byte payload under `c8d5a101` (gatt-matrix-1 case 2) and also with the compact call UUID `c8d64ebd-54dc-065e-c840-000000000000` as the service UUID with 1 byte of data, 19 bytes in all (gatt-matrix-2). Which bytes were left out is not known.
 3. `IsDiscoverable=true` is the documented way to get the service UUID into the advert (Microsoft Learn, "Bluetooth GATT Server": "When a service is both Discoverable and Connectable, the system will add the Service Uuid to the advertisement packet"). It also broadcasts the PC's friendly name, which is option B.
 4. `BluetoothLEAdvertisementPublisher` refuses a 128-bit service UUID (`c8d5a101`: `E_INVALIDARG`). It does put the 22-byte `0xFFFF` manufacturer announcement on air (radio-check-2: Started), but only as a non-connectable advert.
-5. Default Android finds MeshLive by the `c8d5a101` service-UUID list filter (`BleL2capControl.kt:464`). With "Find iPhones" on, it also uses a masked compact-UUID list filter (`BleL2capControl.kt:465-473`, `CompactDiscoveryAnnouncement.kt:98-99`). Both filters match only the advert's service-UUID list (AD types 0x02..0x07), never service data. So Android sees none of the forms in items 1-4.
+5. Default Android finds Téo Studio by the `c8d5a101` service-UUID list filter (`BleL2capControl.kt:464`). With "Find iPhones" on, it also uses a masked compact-UUID list filter (`BleL2capControl.kt:465-473`, `CompactDiscoveryAnnouncement.kt:98-99`). Both filters match only the advert's service-UUID list (AD types 0x02..0x07), never service data. So Android sees none of the forms in items 1-4.
 
 **Wire form (option A as asked).** The PC hosts its normal GATT database: `c8d5a105` with `c8d5a103`/`c8d5a104`, the existing `central::SERVICE/WRITE/NOTIFY`. It adds one more "announcement" provider. That provider's service UUID is the role's compact 128-bit UUID (PROTOCOL "Experimental iPhone compact discovery", magic `0xC8D6`, version 2 for rotating IDs). Its `ServiceData` is empty, or 1 byte if Windows refuses empty (to be measured). The advert is then expected to carry one 128-bit service-data AD:
 
@@ -64,7 +64,7 @@ Roughly items 1 and 3 are small; item 2 is the bulk and reuses tested modules.
 3. **Phone.** Switch on; the PC appears in Nearby within 1.5 s (CF-OUT-01) screen-on (A) or also screen-off (A2), and a phone calls the PC (ACTIVE, audio both ways). This is repeated after an epoch boundary, then with 5 other phones advertising (crowd), then with Bluetooth off/on on the PC.
 4. **Privacy.** The observer confirms no name and no fixed address. Two phones with the switch on in different places see different RDIs and addresses for the same PC across epochs.
 
-**Open measurement: what is on air.** The S22 HCI snoop was inconclusive because MeshLive's offloaded filters drop non-matching adverts before the host sees them. Recommended observer, in order:
+**Open measurement: what is on air.** The S22 HCI snoop was inconclusive because Téo Studio's offloaded filters drop non-matching adverts before the host sees them. Recommended observer, in order:
 
 - **(1)** nRF Connect for Mobile (Nordic) on a test phone: Scanner tab, no filters, "Show raw data". It lists every advert with the address, address type and raw AD bytes, and is a free, widely used reference tool. It needs a user tap, scheduled with root.
 - **(2)** A second Windows PC running a passive `BluetoothLEAdvertisementWatcher` with no filters, logging `BluetoothAddress`, `BluetoothAddressType`, `AdvertisementType` and the raw `DataSections` (an `examples/observe_adverts` tool can be written now, run-gated by `--approved`).
@@ -79,7 +79,7 @@ The address-type question (public vs random) needs (1) or (3); (2) shows what an
 - (A2) Recommended, as above.
 
 **Review questions.**
-- Is a fixed "PC announcement" UUID (A2) acceptable as a class marker? It tells observers "a MeshLive PC" the same way `c8d5a101` tells them "a MeshLive phone".
+- Is a fixed "PC announcement" UUID (A2) acceptable as a class marker? It tells observers "a Téo Studio PC" the same way `c8d5a101` tells them "a Téo Studio phone".
 - Should a viewer request and a stream offer from a PC be in v1, or calls only?
 - Is the screen-on limit of plain A acceptable if A2 is rejected?
 
@@ -92,7 +92,7 @@ The address-type question (public vs random) needs (1) or (3); (2) shows what an
 | R3 | an extended-advertising PDU is invisible to Android's legacy-only scan settings | should-fix | the observer records the PDU type; extended needs setLegacy(false) per phone |
 | R4 | empty-data service-data filters match any payload on API 29+, but offload support differs and slot exhaustion falls back to host matching | should-fix | own filter guard and drop order (never takes discovery down), unit test, screen-off test on all phones with offload status logged |
 | R5 | Windows exposes no advertising-address API; outgoing connections use the public address | should-fix (hard gate) | fail-closed DeviceFamilyPolicy allowlist (adapter, driver, OS build) with evidence; the address must change at the same moment as the RDI; outgoing-call public address recorded as a residual; the legacy-only Android rule is a warning, not fail-closed (citation corrected) |
-| R6 | the fixed UUID marks "a MeshLive PC" | note | acceptable; stated in what nearby phones can see |
+| R6 | the fixed UUID marks "a Téo Studio PC" | note | acceptable; stated in what nearby phones can see |
 | R7 | spoofing/overload | should-fix | same strict decoder, dedup and acceptAnnouncement; own counters; precedence manufacturer > compact UUID > PC service data; exactly 9 bytes |
 | R8 | A2 needs a new codec, not CompactDiscoveryAnnouncement.decode; rotating acceptance must be on | should-fix | new codec with shared Kotlin/Swift/Rust vectors; both switches required, UI hint |
 | R9 | the per-epoch provider restart must not drop an active call | should-fix | tests: call across a boundary, restart latency vs boundary silence, Bluetooth off/on in a call |

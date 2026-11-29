@@ -263,7 +263,7 @@
                         android:paddingTop="4dp"
                         android:paddingEnd="12dp"
                         android:paddingBottom="4dp"
-                        android:text="Heat: Normal"
+                        android:text="Nhiệt độ: Bình thường"
                         android:textAppearance="@style/TextAppearance.App.Body"
                         android:textColor="@android:color/white" />
 
@@ -277,7 +277,7 @@
                         android:paddingTop="4dp"
                         android:paddingEnd="12dp"
                         android:paddingBottom="4dp"
-                        android:text="Battery: --"
+                        android:text="Pin: --"
                         android:textAppearance="@style/TextAppearance.App.Body"
                         android:textColor="@android:color/white" />
                 </LinearLayout>
@@ -386,7 +386,7 @@
                             android:layout_width="8dp"
                             android:layout_height="8dp"
                             android:background="@drawable/connection_status_dot"
-                            android:contentDescription="No receiver connected" />
+                            android:contentDescription="Chưa có thiết bị nhận kết nối" />
 
                         <TextView
                             android:id="@+id/broadcastStatusText"
@@ -444,7 +444,7 @@
                             android:id="@+id/broadcastMuteButton"
                             style="@style/Widget.App.RoundControl"
                             android:checkable="true"
-                            android:contentDescription="Mute microphone"
+                            android:contentDescription="Tắt micrô"
                             android:visibility="gone"
                             app:icon="@drawable/ic_mic" />
 
@@ -469,7 +469,7 @@
                             android:id="@+id/broadcastCameraButton"
                             style="@style/Widget.App.RoundControl"
                             android:checkable="true"
-                            android:contentDescription="Turn camera off"
+                            android:contentDescription="Tắt camera"
                             android:visibility="gone"
                             app:icon="@drawable/ic_videocam" />
 
@@ -494,7 +494,7 @@
                             style="@style/Widget.App.Button.Live"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:contentDescription="Start broadcast"
+                            android:contentDescription="Bắt đầu phát trực tiếp"
                             android:enabled="false"
                             android:text="@string/action_go_live"
                             app:icon="@drawable/ic_live" />
@@ -518,7 +518,7 @@
                         <com.example.bluetoothtest.LabeledRoundButton
                             android:id="@+id/cameraSwitchButton"
                             style="@style/Widget.App.RoundControl"
-                            android:contentDescription="Switch to front camera"
+                            android:contentDescription="Chuyển sang camera trước"
                             app:icon="@drawable/ic_camera_switch" />
 
                         <TextView
@@ -540,7 +540,7 @@
                         <com.example.bluetoothtest.LabeledRoundButton
                             android:id="@+id/broadcastPauseButton"
                             style="@style/Widget.App.RoundControl"
-                            android:contentDescription="Pause broadcast"
+                            android:contentDescription="Tạm dừng phát"
                             android:visibility="gone"
                             app:icon="@drawable/ic_pause" />
 
@@ -579,7 +579,7 @@
                         android:layout_width="28dp"
                         android:layout_height="28dp"
                         android:importantForAccessibility="no"
-                        android:src="@drawable/ic_stat_meshlive"
+                        android:src="@drawable/ic_stat_teostudio"
                         app:tint="@color/text_primary" />
 
                     <TextView
@@ -1622,8 +1622,8 @@
                     android:layout_marginStart="24dp"
                     android:layout_marginEnd="24dp"
                     android:layout_marginBottom="112dp"
-                    android:contentDescription="Push to talk. Touch and hold to talk; your microphone is muted when you let go."
-                    android:text="Hold to talk"
+                    android:contentDescription="Nhấn để nói. Chạm và giữ để nói; micrô sẽ tắt khi bạn thả tay."
+                    android:text="Giữ để nói"
                     android:textSize="16sp"
                     android:visibility="gone"
                     app:cornerRadius="36dp"
@@ -2759,7 +2759,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:textAppearance="@style/TextAppearance.App.Body"
-                        android:text="Automatic device-compatible call profile"
+                        android:text="Cấu hình cuộc gọi tự động tương thích với thiết bị"
                         />
 
                     </LinearLayout>
@@ -2835,7 +2835,7 @@
                         style="@style/Widget.App.FieldLabel"
                         android:layout_marginTop="16dp"
                         android:labelFor="@id/rateControlSpinner"
-                        android:text="Bitrate allocation (experimental)" />
+                        android:text="Phân bổ bitrate (thử nghiệm)" />
 
                     <Spinner
                         android:id="@+id/rateControlSpinner"
@@ -2903,7 +2903,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
                         android:textAppearance="@style/TextAppearance.App.BodyLarge"
-                        android:text="Video bitrate"
+                        android:text="Bitrate video"
                         />
 
                     <SeekBar
@@ -3233,7 +3233,7 @@
                                 android:gravity="center_vertical"
                                 android:background="?attr/selectableItemBackground"
                                 android:textAppearance="@style/TextAppearance.App.RowLabel"
-                                android:text="Experimental: temporal layering (may drop enhancement frames under congestion)"
+                                android:text="Thử nghiệm: phân lớp theo thời gian (có thể bỏ khung hình tăng cường khi nghẽn mạng)"
                                 android:paddingTop="16dp"
                                 android:paddingBottom="16dp"/>
                         </LinearLayout>
@@ -3241,7 +3241,7 @@
                             android:id="@+id/experimentalTemporalLayersSwitch"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:contentDescription="Experimental: temporal layering (may drop enhancement frames under congestion)"
+                            android:contentDescription="Thử nghiệm: phân lớp theo thời gian (có thể bỏ khung hình tăng cường khi nghẽn mạng)"
                             android:minHeight="56dp" />
 
                     </LinearLayout>
@@ -3252,7 +3252,7 @@
                         android:layout_height="wrap_content"
                         android:textAppearance="@style/TextAppearance.App.Body"
                         android:visibility="gone"
-                        android:text="Off by default. While a Bluetooth link is tight, every other frame is made droppable and slow links may skip those frames instead of building delay. Costs picture quality; applies to streams started after it is changed."
+                        android:text="Mặc định tắt. Khi liên kết Bluetooth bị giới hạn, cho phép bỏ cách một khung hình để liên kết chậm có thể bỏ qua chúng thay vì tích lũy độ trễ. Chất lượng hình ảnh sẽ giảm; áp dụng cho các luồng bắt đầu sau khi thay đổi."
                         />
 
                     <LinearLayout
@@ -3279,7 +3279,7 @@
                                 android:gravity="center_vertical"
                                 android:background="?attr/selectableItemBackground"
                                 android:textAppearance="@style/TextAppearance.App.RowLabel"
-                                android:text="Relay: slow viewers skip to keyframes"
+                                android:text="Chuyển tiếp: người xem có kết nối chậm sẽ bỏ qua đến khung hình khóa"
                                 android:paddingTop="16dp"
                                 android:paddingBottom="16dp"/>
                         </LinearLayout>
@@ -3287,7 +3287,7 @@
                             android:id="@+id/relayChildMediaAgeSwitch"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:contentDescription="Relay: slow viewers skip to keyframes"
+                            android:contentDescription="Chuyển tiếp: người xem có kết nối chậm sẽ bỏ qua đến khung hình khóa"
                             android:minHeight="56dp" />
 
                     </LinearLayout>
@@ -3298,7 +3298,7 @@
                         android:layout_height="wrap_content"
                         android:textAppearance="@style/TextAppearance.App.Body"
                         android:visibility="gone"
-                        android:text="On by default. When this phone forwards a stream and the next phone's link is slower than the stream, that phone skips old video to the next keyframe while its sound continues. Off: nothing is skipped and a viewer that falls too far behind is disconnected so it can find another route. Applies to forwarding started after it is changed."
+                        android:text="Mặc định bật. Khi điện thoại này chuyển tiếp luồng và liên kết của điện thoại tiếp theo chậm hơn luồng phát, điện thoại đó bỏ qua video cũ đến khung hình khóa tiếp theo trong khi âm thanh vẫn tiếp tục. Khi tắt: không bỏ khung hình; người xem bị chậm quá mức sẽ ngắt kết nối để tìm tuyến khác. Áp dụng cho hoạt động chuyển tiếp bắt đầu sau khi thay đổi."
                         />
 
                     <LinearLayout

@@ -1,40 +1,18 @@
 <div align="center">
 
-<img src="docs/brand/meshlive-icon-1024.png" width="96" alt="MeshLive icon" />
+<img src="docs/brand/teo-studio-icon-1024.png" width="112" alt="Téo Studio icon" />
 
-# MeshLive
+# Téo Studio
 
-Calls, chats and livestreams over a Bluetooth mesh.<br/>
-Every phone passes it on, so you reach further than Bluetooth alone.<br/>
-No internet, no SIM, no account.
+Ứng dụng Android gọi điện, nhắn tin và phát trực tiếp với người ở gần qua Bluetooth.
 
-<br/>
+Không cần Internet, SIM hoặc tài khoản cho các tính năng kết nối lân cận.
 
-<p>
-  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat&logo=android&logoColor=white" />
-  <img alt="License GPLv3" src="https://img.shields.io/badge/License-GPLv3-FF3B30?style=flat&logo=gnu&logoColor=white" />
-  <a href="https://github.com/MeshLive/meshlive-android/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/MeshLive/meshlive-android?style=flat&color=FF3B30&labelColor=181717&logo=github" /></a>
-  <a href="https://github.com/MeshLive/meshlive-android/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/MeshLive/meshlive-android/total?style=flat&color=FF3B30&labelColor=181717&logo=github&label=downloads" /></a>
-  <a href="https://scorecard.dev/viewer/?uri=github.com/MeshLive/meshlive-android"><img alt="OpenSSF Scorecard" src="https://api.scorecard.dev/projects/github.com/MeshLive/meshlive-android/badge" /></a>
-</p>
+**Bản tùy biến Android dựa trên dự án MeshLive mã nguồn mở (GPL-3.0-or-later).**
 
-<a href="https://play.google.com/store/apps/details?id=io.github.meshlive.app"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60" /></a>
-&nbsp;
-<a href="https://github.com/MeshLive/meshlive-android/releases/latest"><img alt="Get it on GitHub" src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" height="60" /></a>
-&nbsp;
-<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/MeshLive/meshlive-android"><img alt="Get it on Obtainium" src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" height="60" /></a>
-
-<sub>Free · open source · <a href="docs/user-guide.md#install">How to install</a></sub>
-
-<p>Also on iPhone, Windows and soon the Mac: downloads for every platform and demo videos at <a href="https://meshlive.github.io"><b>meshlive.github.io</b></a></p>
-
-<br/>
-<br/>
-
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/04-calls.png" width="180" alt="Calls: people nearby" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/02-live.png" width="180" alt="Live nearby" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/03-golive.png" width="180" alt="Go live: video, or audio only" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/05-settings.png" width="180" alt="Settings" />
+<a href="https://github.com/teoscrvn-glitch/Chat_No-wifi_Teo"><img alt="Mã nguồn Téo Studio" src="https://img.shields.io/badge/GitHub-T%C3%A9o%20Studio-181717?style=flat&logo=github" /></a>
+<a href="https://github.com/teoscrvn-glitch/Chat_No-wifi_Teo/actions"><img alt="Build APK" src="https://img.shields.io/badge/Android-APK%20build-3DDC84?style=flat&logo=android&logoColor=white" /></a>
+<a href="LICENSE"><img alt="License GPLv3" src="https://img.shields.io/badge/License-GPLv3-FF3B30?style=flat&logo=gnu&logoColor=white" /></a>
 
 </div>
 
@@ -71,11 +49,11 @@ No internet, no SIM, no account.
 </tr>
 </table>
 
-Works wherever there's no signal or Wi-Fi, like hikes, festivals, trips and basements. MeshLive is in **beta**: see [which phones work](docs/devices.md), and don't rely on it where your safety depends on it.
+Works wherever there's no signal or Wi-Fi, like hikes, festivals, trips and basements. Téo Studio is in **beta**: see [which phones work](docs/devices.md), and don't rely on it where your safety depends on it.
 
 ## How it works
 
-Bluetooth on its own reaches about 10 to 30 metres. MeshLive turns every phone running it into a relay: your livestream or call hops from phone to phone, so the more people around you use MeshLive, the further you reach.
+Bluetooth on its own reaches about 10 to 30 metres. Téo Studio turns every phone running it into a relay: your livestream or call hops from phone to phone, so the more people around you use Téo Studio, the further you reach.
 
 <p align="center">
   <img src="docs/brand/mesh-how-it-works.png" width="800" alt="Four phones in a row about 20 metres apart. The first is live; each phone passes the stream to the next, so the reach is about 60 metres and grows with every phone." />

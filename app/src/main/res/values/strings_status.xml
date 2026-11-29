@@ -2,58 +2,58 @@
 <!-- Status lines and short dialogs that were hard-coded English in Kotlin (cosmetics pass 2026-10-21). Plain words; the
      technical reason, where there is one, goes to the log instead. Debug/benchmark-only lines stay in code. -->
 <resources>
-    <string name="status_line_bluetooth_off">Bluetooth is off.</string>
-    <string name="status_search_wait">Android limits how often apps can search. Searching again in %1$d s.</string>
-    <string name="status_turn_on_bluetooth">Turn on Bluetooth to continue.</string>
-    <string name="status_no_bluetooth">This phone doesn\'t support Bluetooth.</string>
-    <string name="status_bluetooth_off_retry">Turn on Bluetooth, then try again.</string>
-    <string name="status_ready_live">Ready. Go live or find livestreams.</string>
-    <string name="status_too_hot">Your phone is too hot. Let it cool down before starting video.</string>
+    <string name="status_line_bluetooth_off">Bluetooth đang tắt.</string>
+    <string name="status_search_wait">Android giới hạn tần suất tìm kiếm ứng dụng. Sẽ tìm lại sau %1$d giây.</string>
+    <string name="status_turn_on_bluetooth">Bật Bluetooth để tiếp tục.</string>
+    <string name="status_no_bluetooth">Điện thoại này không hỗ trợ Bluetooth.</string>
+    <string name="status_bluetooth_off_retry">Bật Bluetooth rồi thử lại.</string>
+    <string name="status_ready_live">Sẵn sàng. Hãy phát trực tiếp hoặc tìm buổi phát ở gần.</string>
+    <string name="status_too_hot">Điện thoại quá nóng. Hãy để máy nguội trước khi bắt đầu video.</string>
 
     <!-- Going live -->
-    <string name="live_status_bluetooth_off">Bluetooth is off. Your stream comes back when Bluetooth is on.</string>
-    <string name="live_status_bluetooth_back">Bluetooth is back on. Your stream is visible again.</string>
-    <string name="live_status_paused_viewers">Paused. Viewers stay connected.</string>
-    <string name="live_status_paused_audio">Paused. The microphone is off. Listeners stay connected.</string>
-    <string name="live_status_resuming">Resuming…</string>
-    <string name="live_status_resumed">You\'re live again.</string>
-    <string name="live_status_waiting">You\'re live. Waiting for viewers.</string>
-    <string name="live_status_no_viewer">No viewer is ready yet.</string>
-    <string name="live_status_failed">Couldn\'t start the stream. Try again.</string>
-    <string name="live_camera_size">The %1$s camera can\'t match this stream\'s size. Flip the camera before going live.</string>
-    <string name="camera_failed">The camera couldn\'t start. Close other camera apps and try again.</string>
-    <string name="relay_failed">Couldn\'t start passing video on. Try again.</string>
+    <string name="live_status_bluetooth_off">Bluetooth đang tắt. Buổi phát sẽ tiếp tục khi Bluetooth được bật lại.</string>
+    <string name="live_status_bluetooth_back">Bluetooth đã bật lại. Buổi phát của bạn đã hiển thị trở lại.</string>
+    <string name="live_status_paused_viewers">Đã tạm dừng. Người xem vẫn được kết nối.</string>
+    <string name="live_status_paused_audio">Đã tạm dừng. Micrô đã tắt. Người nghe vẫn được kết nối.</string>
+    <string name="live_status_resuming">Đang tiếp tục…</string>
+    <string name="live_status_resumed">Bạn đã phát trực tiếp trở lại.</string>
+    <string name="live_status_waiting">Đang phát trực tiếp. Đang chờ người xem.</string>
+    <string name="live_status_no_viewer">Chưa có người xem sẵn sàng.</string>
+    <string name="live_status_failed">Không thể bắt đầu phát trực tiếp. Hãy thử lại.</string>
+    <string name="live_camera_size">Camera %1$s không hỗ trợ kích thước của luồng này. Hãy đổi camera trước khi phát trực tiếp.</string>
+    <string name="camera_failed">Không thể khởi động camera. Hãy đóng các ứng dụng camera khác rồi thử lại.</string>
+    <string name="relay_failed">Không thể bắt đầu chuyển tiếp video. Hãy thử lại.</string>
 
     <!-- Watching -->
-    <string name="watch_rejoining">Found another way to reach the stream. Reconnecting…</string>
-    <string name="watch_connection_lost">Connection lost. Looking for the stream again…</string>
-    <string name="watch_stream_lost">The stream was lost. Showing nearby broadcasts.</string>
-    <string name="watch_cannot_play">This phone can\'t play this stream.</string>
-    <string name="watch_stream_full">This stream is full right now. It shows as available when there\'s room.</string>
-    <string name="watch_joining">Joining %1$s…</string>
-    <string name="watch_reconnecting">Reconnecting to the same stream…</string>
-    <string name="watch_failed">Couldn\'t start watching. Try again.</string>
+    <string name="watch_rejoining">Đã tìm được đường kết nối khác tới buổi phát. Đang kết nối lại…</string>
+    <string name="watch_connection_lost">Mất kết nối. Đang tìm lại buổi phát…</string>
+    <string name="watch_stream_lost">Buổi phát bị mất. Đang hiển thị các buổi phát ở gần.</string>
+    <string name="watch_cannot_play">Điện thoại này không thể phát buổi phát đó.</string>
+    <string name="watch_stream_full">Buổi phát hiện đã đầy. Sẽ hiển thị khả dụng khi còn chỗ.</string>
+    <string name="watch_joining">Đang tham gia %1$s…</string>
+    <string name="watch_reconnecting">Đang kết nối lại với cùng buổi phát…</string>
+    <string name="watch_failed">Không thể xem buổi phát. Hãy thử lại.</string>
 
     <!-- Calls -->
-    <string name="call_no_video_support">Video isn\'t supported on this phone.</string>
-    <string name="call_waiting_for_messages">Finishing a message exchange first. Tap the person again in a moment.</string>
-    <string name="call_incoming_busy">A call is coming in. Try again in a moment.</string>
-    <string name="call_choose_title">Call %1$s</string>
-    <string name="call_couldnt_start">Couldn\'t start the call. Try again.</string>
+    <string name="call_no_video_support">Điện thoại này không hỗ trợ video.</string>
+    <string name="call_waiting_for_messages">Đang hoàn tất trao đổi tin nhắn trước. Hãy chạm vào người đó sau giây lát.</string>
+    <string name="call_incoming_busy">Có cuộc gọi đến. Hãy thử lại sau giây lát.</string>
+    <string name="call_choose_title">Gọi %1$s</string>
+    <string name="call_couldnt_start">Không thể bắt đầu cuộc gọi. Hãy thử lại.</string>
 
     <!-- Wi-Fi advice (WifiCoexistence) -->
-    <string name="wifi_advice_title">Turn off Wi-Fi for smoother video</string>
-    <string name="wifi_advice">Your 2.4 GHz Wi-Fi connection may slow Bluetooth. Try a 5 GHz network or turn Wi-Fi off to improve video.</string>
-    <string name="wifi_advice_continue">Continue anyway</string>
+    <string name="wifi_advice_title">Tắt Wi-Fi để video mượt hơn</string>
+    <string name="wifi_advice">Kết nối Wi-Fi 2,4 GHz có thể làm chậm Bluetooth. Hãy thử mạng 5 GHz hoặc tắt Wi-Fi để cải thiện video.</string>
+    <string name="wifi_advice_continue">Vẫn tiếp tục</string>
 
     <!-- "You appear as" (OwnNearbyName): the made-up name people nearby see for this phone. -->
-    <string name="appear_as">You appear as %1$s</string>
-    <string name="appear_as_rotating">You appear as %1$s · changes every 15 min</string>
-    <string name="appear_as_info_title">Your name nearby</string>
-    <string name="appear_as_info">To keep you private, your phone shows people nearby a random ID that changes every 15 minutes, and they see a made-up name made from it. Your real name, if you set one, is only sent encrypted to the people you choose (Settings › Your name).</string>
-    <string name="settings_name_not_set_rotating">Not set</string>
+    <string name="appear_as">Bạn hiển thị với tên %1$s</string>
+    <string name="appear_as_rotating">Bạn hiển thị với tên %1$s · thay đổi sau mỗi 15 phút</string>
+    <string name="appear_as_info_title">Tên của bạn hiển thị ở gần</string>
+    <string name="appear_as_info">Để bảo vệ quyền riêng tư, điện thoại hiển thị với người ở gần một ID ngẫu nhiên thay đổi mỗi 15 phút và một tên giả được tạo từ ID đó. Tên thật bạn đặt (nếu có) chỉ được gửi mã hóa cho những người bạn chọn (Cài đặt › Tên của bạn).</string>
+    <string name="settings_name_not_set_rotating">Chưa đặt</string>
 
     <!-- Chat attachments -->
-    <string name="attach_cannot_open_type">This type of file can\'t be opened here.</string>
-    <string name="attach_no_app">No app on this phone can open this file.</string>
+    <string name="attach_cannot_open_type">Không thể mở loại tệp này tại đây.</string>
+    <string name="attach_no_app">Không có ứng dụng nào trên điện thoại có thể mở tệp này.</string>
 </resources>

@@ -2,79 +2,79 @@
 <!-- Audio-only live stream ("radio"), Design AL. Sentence case, short; long explanations are dialogs. -->
 <resources>
     <!-- Settings > Features (off until the phone tests pass) -->
-    <string name="feat_audio_live">Audio-only live</string>
-    <string name="feat_audio_live_description">Go live with sound only. It uses less Bluetooth capacity than video and keeps playing with the screen off. Anyone nearby with MeshLive can listen, and helping phones can pass it further.</string>
+    <string name="feat_audio_live">Phát trực tiếp chỉ có âm thanh</string>
+    <string name="feat_audio_live_description">Go live with sound only. It uses less Bluetooth capacity than video and keeps playing with the screen off. Anyone nearby with Téo Studio can listen, and helping phones can pass it further.</string>
 
     <!-- Go live choice -->
-    <string name="go_live_choice_title">Go live</string>
-    <string name="go_live_choice_video">Video and audio</string>
-    <string name="go_live_choice_audio">Audio only</string>
-    <string name="go_live_choice_hint">Audio only uses less Bluetooth capacity and keeps playing with the screen off.</string>
+    <string name="go_live_choice_title">Phát trực tiếp</string>
+    <string name="go_live_choice_video">Video và âm thanh</string>
+    <string name="go_live_choice_audio">Chỉ âm thanh</string>
+    <string name="go_live_choice_hint">Chỉ phát âm thanh sử dụng ít băng thông Bluetooth hơn và vẫn tiếp tục phát khi màn hình tắt.</string>
 
     <!-- Broadcast screen -->
-    <string name="audio_live_screen_title">Audio only</string>
-    <string name="audio_live_back">Back</string>
+    <string name="audio_live_screen_title">Chỉ âm thanh</string>
+    <string name="audio_live_back">Quay lại</string>
     <string name="audio_live_timer_zero">0:00</string>
-    <string name="audio_live_title_label">Title</string>
-    <string name="audio_live_title_hint">Optional. Anyone nearby can read it</string>
-    <string name="audio_live_quality_label">Quality</string>
-    <string name="audio_live_quality_voice">Voice</string>
-    <string name="audio_live_quality_low">Low data</string>
-    <string name="audio_live_quality_music">Music</string>
-    <string name="audio_live_quality_detail">%1$s: about %2$d kbps over the air</string>
-    <string name="audio_live_meter_description">Microphone level</string>
-    <string name="audio_live_mic_note">Mute sends silence, but the microphone stays on. Pause turns the microphone off. Audio already sent may still play for listeners.</string>
-    <string name="audio_live_start">Start</string>
-    <string name="audio_live_mute">Mute</string>
-    <string name="audio_live_unmute">Unmute</string>
-    <string name="audio_live_status_ready">Ready. Nobody is listening yet</string>
-    <string name="audio_live_status_waiting">Live. Waiting for listeners</string>
-    <string name="audio_live_status_listeners">Live. %1$d listening</string>
-    <string name="audio_live_status_paused">Paused. The microphone is off</string>
-    <string name="audio_live_status_muted">Muted. Sending silence</string>
-    <string name="audio_live_status_starting">Starting…</string>
-    <string name="audio_live_stopped_title">Audio broadcast stopped</string>
-    <string name="audio_live_ok">OK</string>
-    <string name="audio_live_permission_needed">Allow the microphone to broadcast audio.</string>
+    <string name="audio_live_title_label">Tiêu đề</string>
+    <string name="audio_live_title_hint">Không bắt buộc. Mọi người ở gần có thể đọc được.</string>
+    <string name="audio_live_quality_label">Chất lượng</string>
+    <string name="audio_live_quality_voice">Giọng nói</string>
+    <string name="audio_live_quality_low">Tiết kiệm dữ liệu</string>
+    <string name="audio_live_quality_music">Âm nhạc</string>
+    <string name="audio_live_quality_detail">%1$s: khoảng %2$d kbps khi truyền</string>
+    <string name="audio_live_meter_description">Mức âm thanh của micrô</string>
+    <string name="audio_live_mic_note">Tắt tiếng sẽ gửi âm thanh im lặng nhưng micrô vẫn bật. Tạm dừng sẽ tắt micrô. Âm thanh đã gửi trước đó vẫn có thể tiếp tục phát với người nghe.</string>
+    <string name="audio_live_start">Bắt đầu</string>
+    <string name="audio_live_mute">Tắt micrô</string>
+    <string name="audio_live_unmute">Bật micrô</string>
+    <string name="audio_live_status_ready">Sẵn sàng. Chưa có ai đang nghe</string>
+    <string name="audio_live_status_waiting">Đang phát. Chờ người nghe</string>
+    <string name="audio_live_status_listeners">Đang phát. Có %1$d người nghe</string>
+    <string name="audio_live_status_paused">Đã tạm dừng. Micrô đang tắt</string>
+    <string name="audio_live_status_muted">Đã tắt tiếng. Đang gửi âm thanh im lặng</string>
+    <string name="audio_live_status_starting">Đang bắt đầu…</string>
+    <string name="audio_live_stopped_title">Đã dừng phát âm thanh</string>
+    <string name="audio_live_ok">Đồng ý</string>
+    <string name="audio_live_permission_needed">Cho phép sử dụng micrô để phát âm thanh.</string>
 
     <!-- Listening screen and Watch rows -->
-    <string name="audio_live_listen_title">Radio</string>
-    <string name="audio_live_listen_meter_description">Sound level</string>
-    <string name="audio_live_listen_info">Anyone nearby with MeshLive can listen, including phones that pass it on. While you listen, anyone nearby with radio equipment can recognise your phone. Titles from people you have not verified are unconfirmed. Volume is your phone\'s media volume.</string>
-    <string name="audio_live_listen_mute">Mute</string>
-    <string name="audio_live_listen_unmute">Unmute</string>
-    <string name="audio_live_listen_stop">Stop</string>
-    <string name="audio_live_listen_block">Block this person</string>
-    <string name="audio_live_listen_blocked">Blocked. Their broadcasts are hidden.</string>
-    <string name="audio_live_route_direct">Direct</string>
-    <string name="audio_live_route_via_one">Via 1 phone</string>
-    <string name="audio_live_route_via">Via %1$d phones</string>
-    <string name="audio_live_listen_state_connecting">Connecting…</string>
-    <string name="audio_live_listen_state_live">Live</string>
-    <string name="audio_live_listen_state_reconnecting">Reconnecting…</string>
-    <string name="audio_live_listen_state_paused">Paused by broadcaster</string>
-    <string name="audio_live_listen_state_ended">Ended</string>
-    <string name="audio_live_listen_state_muted">Live. Muted</string>
-    <string name="audio_live_listen_name_default">Radio nearby</string>
-    <string name="audio_live_row_audio_only">Audio only</string>
-    <string name="audio_live_row_from_further">Radio from further away</string>
-    <string name="audio_live_row_nearby">Radio nearby</string>
-    <string name="audio_live_row_from_seen">Radio from %1$s</string>
-    <string name="audio_live_row_from_name">Radio from %1$s</string>
-    <string name="audio_live_row_someone">Someone nearby is on the radio</string>
+    <string name="audio_live_listen_title">Đài phát thanh</string>
+    <string name="audio_live_listen_meter_description">Mức âm thanh</string>
+    <string name="audio_live_listen_info">Anyone nearby with Téo Studio can listen, including phones that pass it on. While you listen, anyone nearby with radio equipment can recognise your phone. Titles from people you have not verified are unconfirmed. Volume is your phone\'s media volume.</string>
+    <string name="audio_live_listen_mute">Tắt tiếng</string>
+    <string name="audio_live_listen_unmute">Bật tiếng</string>
+    <string name="audio_live_listen_stop">Dừng</string>
+    <string name="audio_live_listen_block">Chặn người này</string>
+    <string name="audio_live_listen_blocked">Đã chặn. Buổi phát của họ bị ẩn.</string>
+    <string name="audio_live_route_direct">Trực tiếp</string>
+    <string name="audio_live_route_via_one">Qua 1 điện thoại</string>
+    <string name="audio_live_route_via">Qua %1$d điện thoại</string>
+    <string name="audio_live_listen_state_connecting">Đang kết nối…</string>
+    <string name="audio_live_listen_state_live">Đang phát</string>
+    <string name="audio_live_listen_state_reconnecting">Đang kết nối lại…</string>
+    <string name="audio_live_listen_state_paused">Đã tạm dừng bởi người phát</string>
+    <string name="audio_live_listen_state_ended">Đã kết thúc</string>
+    <string name="audio_live_listen_state_muted">Đang phát. Đã tắt tiếng</string>
+    <string name="audio_live_listen_name_default">Đài phát thanh ở gần</string>
+    <string name="audio_live_row_audio_only">Chỉ âm thanh</string>
+    <string name="audio_live_row_from_further">Phát thanh từ xa</string>
+    <string name="audio_live_row_nearby">Phát thanh ở gần</string>
+    <string name="audio_live_row_from_seen">Đài phát thanh từ %1$s</string>
+    <string name="audio_live_row_from_name">Đài phát thanh từ %1$s</string>
+    <string name="audio_live_row_someone">Có người ở gần đang phát thanh</string>
 
     <!-- Disclosure shown before the first broadcast -->
-    <string name="audio_live_disclosure_title">Going live</string>
-    <string name="audio_live_disclosure_message">Your livestream is public. Anyone nearby with MeshLive can listen, and it can be passed on to people further away. Listeners, and anyone nearby with radio equipment, can tell it is your phone.</string>
-    <string name="audio_live_disclosure_confirm">Go live with audio</string>
+    <string name="audio_live_disclosure_title">Bắt đầu phát trực tiếp</string>
+    <string name="audio_live_disclosure_message">Your livestream is public. Anyone nearby with Téo Studio can listen, and it can be passed on to people further away. Listeners, and anyone nearby with radio equipment, can tell it is your phone.</string>
+    <string name="audio_live_disclosure_confirm">Phát trực tiếp bằng âm thanh</string>
 
     <!-- Notification (broadcaster; lock-screen text stays neutral) -->
-    <string name="audio_live_notification_broadcasting">Broadcasting audio</string>
-    <string name="audio_live_notification_listening">Listening to a live broadcast</string>
-    <string name="audio_live_notification_mute">Mute</string>
-    <string name="audio_live_notification_stop">Stop</string>
-    <string name="audio_live_reminder_title">Still broadcasting</string>
-    <string name="audio_live_reminder_stopped">Audio broadcast stopped: nobody answered the reminder.</string>
-    <string name="audio_live_reminder_text">Your audio broadcast is still on. Tap to open it, or stop it.</string>
-    <string name="audio_live_switch_to_video">Switch to video</string>
+    <string name="audio_live_notification_broadcasting">Đang phát âm thanh</string>
+    <string name="audio_live_notification_listening">Đang nghe buổi phát trực tiếp</string>
+    <string name="audio_live_notification_mute">Tắt tiếng</string>
+    <string name="audio_live_notification_stop">Dừng</string>
+    <string name="audio_live_reminder_title">Vẫn đang phát</string>
+    <string name="audio_live_reminder_stopped">Đã dừng phát âm thanh: không có ai phản hồi lời nhắc.</string>
+    <string name="audio_live_reminder_text">Buổi phát âm thanh vẫn đang bật. Chạm để mở hoặc dừng.</string>
+    <string name="audio_live_switch_to_video">Chuyển sang video</string>
 </resources>

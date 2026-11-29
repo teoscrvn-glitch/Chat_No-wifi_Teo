@@ -29,11 +29,11 @@ class WipeIncompleteActivity : Activity() {
             textSize = 16f
         }
         val retry = Button(this).apply {
-            text = "Retry"
+            text = "Thử lại"
             setOnClickListener { retry() }
         }
         val appInfo = Button(this).apply {
-            text = "App info"
+            text = "Thông tin ứng dụng"
             setOnClickListener {
                 startActivity(
                     Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null)),
@@ -47,7 +47,7 @@ class WipeIncompleteActivity : Activity() {
                 setPadding(padding, padding, padding, padding)
                 addView(
                     TextView(context).apply {
-                        text = "Wipe incomplete"
+                        text = "Chưa thể xóa toàn bộ dữ liệu"
                         textSize = 22f
                         setTypeface(typeface, Typeface.BOLD)
                     },

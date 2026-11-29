@@ -81,7 +81,7 @@ class PcAnnouncement(
     }
 
     companion object {
-        /** The fixed 128-bit service-data UUID ("a MeshLive PC"). */
+        /** The fixed 128-bit service-data UUID ("a Téo Studio PC"). */
         val UUID: UUID = java.util.UUID.fromString("c8d5a10a-9f88-4f65-a03d-7f5a2fb921fa")
         const val LENGTH = 9
         const val VERSION = 1

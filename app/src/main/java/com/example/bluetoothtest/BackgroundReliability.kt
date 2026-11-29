@@ -687,11 +687,11 @@ data class ForegroundServiceOutcome(
     /** Plain-language notice for the visible activity. */
     fun userNotice(): String = when {
         permissionOffTypes and FGS_CAMERA != 0 && permissionOffTypes and FGS_MICROPHONE != 0 ->
-            "Camera and microphone permissions are off. Turn them on in Settings > Apps > MeshLive > Permissions."
+            "Camera and microphone permissions are off. Turn them on in Cài đặt > Ứng dụng > Téo Studio > Quyền."
         permissionOffTypes and FGS_CAMERA != 0 ->
-            "Camera permission is off. Turn it on in Settings > Apps > MeshLive > Permissions to use the camera."
+            "Camera permission is off. Turn it on in Cài đặt > Ứng dụng > Téo Studio > Quyền to use the camera."
         permissionOffTypes and FGS_MICROPHONE != 0 ->
-            "Microphone permission is off. Turn it on in Settings > Apps > MeshLive > Permissions to be heard."
+            "Microphone permission is off. Turn it on in Cài đặt > Ứng dụng > Téo Studio > Quyền to be heard."
         effectiveTypes == 0 ->
             "Android did not let this session keep running in the background. Open the app and start again."
         requestedTypes and (FGS_CAMERA or FGS_MICROPHONE) != effectiveTypes and (FGS_CAMERA or FGS_MICROPHONE) ->

@@ -34,7 +34,7 @@ internal object WifiSwitchHub {
         snapshot.isOn(WifiFeatures.ID_CARRIER), snapshot.isOn(WifiFeatures.ID_WIDER_REACH), snapshot.isOn(WifiFeatures.ID_DIRECT),
     )
     /**
-     * Reads the last `FeatureCatalog.refresh`. `MeshLiveApplication.snapshotFeatures` (B15) resolves the stored choices at
+     * Reads the last `FeatureCatalog.refresh`. `Téo StudioApplication.snapshotFeatures` (B15) resolves the stored choices at
      * process start, so a process with no MainActivity (a service restart) reads the stored switches, not all off.
      */
     fun current(): WifiSwitches = of(FeatureCatalog.current)
@@ -49,7 +49,7 @@ internal object WifiSwitchHub {
 
     private val DEFAULT_REPORT: (String) -> Unit = { line -> runCatching { android.util.Log.w("BluetoothVideo", line) } }
 
-    /** True on the thread [publish] may run on; MeshLiveApplication sets the main-looper check. Default: any thread (JVM tests). */
+    /** True on the thread [publish] may run on; Téo StudioApplication sets the main-looper check. Default: any thread (JVM tests). */
     @Volatile var isPublishThread: () -> Boolean = { true }
 
     /** Where a failing listener is reported: its class name only, never its message (no secrets). Default: android.util.Log. */
