@@ -29,7 +29,7 @@ jobs:
           java-version: '21'
 
       - name: Cài Android SDK, NDK và CMake
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Cài các gói Android cần thiết
         run: |
