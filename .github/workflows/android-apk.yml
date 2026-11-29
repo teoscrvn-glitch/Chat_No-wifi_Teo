@@ -1,0 +1,58 @@
+name: Build Téo Studio APK
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Lấy mã nguồn
+        uses: actions/checkout@v4
+
+      - name: Cài JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Cài Android SDK, NDK và CMake
+        uses: android-actions/setup-android@v3
+
+      - name: Cài các gói Android cần thiết
+        run: |
+          sdkmanager "platform-tools" "platforms;android-36" "ndk;28.2.13676358" "cmake;3.22.1"
+
+      - name: Cài Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Tải mã nguồn thư viện native
+        run: python tools/fetch_native_sources.py
+
+      - name: Cấp quyền chạy Gradle
+        run: chmod +x ./gradlew
+
+      - name: Build APK Téo Studio
+        run: ./gradlew --no-daemon :app:assembleGithubDebug
+
+      - name: Lưu APK để tải về
+        uses: actions/upload-artifact@v4
+        with:
+          name: teo-studio-apk
+          path: app/build/outputs/apk/github/debug/app-github-debug.apk
+          if-no-files-found: error
+          retention-days: 14
