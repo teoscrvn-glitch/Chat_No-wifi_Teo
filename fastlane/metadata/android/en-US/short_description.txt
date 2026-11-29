@@ -1,0 +1,1 @@
+Calls, chats and livestreams over a Bluetooth mesh. No internet, no account.

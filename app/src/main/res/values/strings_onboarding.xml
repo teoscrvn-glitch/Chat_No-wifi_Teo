@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Step-by-step first run (2026-10-17 redesign): one idea per screen, plain words. -->
+<resources>
+    <string name="ob_next">Next</string>
+    <string name="ob_skip">Skip</string>
+    <string name="ob_not_now">Not now</string>
+    <string name="ob_start">Start</string>
+    <string name="ob_allow">Allow</string>
+    <string name="ob_page_of">Step %1$d of %2$d</string>
+
+    <string name="ob_welcome_title">Call and go live with people nearby</string>
+    <string name="ob_welcome_mesh">Nearby phones can help pass livestreams along, extending their reach.</string>
+    <string name="ob_welcome_text">Calls and livestreams over Bluetooth. No internet or account needed.</string>
+
+    <string name="ob_how_title">What you can do</string>
+    <string name="ob_how_call_title">Call people nearby</string>
+    <string name="ob_how_call_text">Voice or video, encrypted end to end.</string>
+    <string name="ob_how_live_title">Go live</string>
+    <string name="ob_how_live_text">Share video or audio with everyone nearby.</string>
+    <string name="ob_how_relay_title">Reach further</string>
+    <string name="ob_how_relay_text">Other phones can pass calls and video along.</string>
+    <string name="ob_how_private_title">No account</string>
+    <string name="ob_how_private_text">Nothing goes through a server.</string>
+
+    <string name="ob_perm_title">Allow access</string>
+    <string name="ob_perm_text">You can change this later in Android settings.</string>
+    <string name="ob_perm_nearby_title">Nearby devices</string>
+    <string name="ob_perm_nearby_text">MeshLive uses Bluetooth to find and connect to people nearby.</string>
+    <string name="ob_perm_location_title">Location</string>
+    <string name="ob_perm_location_text">Older Android needs this for Bluetooth. MeshLive never reads your location.</string>
+    <string name="ob_perm_camera_title">Camera</string>
+    <string name="ob_perm_camera_text">For video calls and going live.</string>
+    <string name="ob_perm_mic_title">Microphone</string>
+    <string name="ob_perm_mic_text">For calls and live audio.</string>
+    <string name="ob_perm_notif_title">Notifications</string>
+    <string name="ob_perm_notif_text">So your phone rings when someone calls.</string>
+    <string name="ob_perm_allowed">Allowed</string>
+    <string name="ob_perm_missing">Not allowed yet</string>
+
+    <string name="ob_name_title">Hide your phone\'s name</string>
+    <string name="ob_name_text">Nearby devices will see your phone as \"Phone\" instead of its real name. This also lets Macs and PCs call you without a pairing prompt. Other Bluetooth devices (like headphones) will see \"Phone\" too. You can change this any time in Settings &gt; Privacy.</string>
+    <string name="ob_name_hide">Hide name</string>
+    <string name="ob_name_keep">Keep my name</string>
+
+    <string name="ob_bg_title">Work with the screen off</string>
+    <string name="ob_bg_text">Lets calls ring and video keep going while the screen is off.</string>
+    <string name="ob_bg_allowed">Done. MeshLive can keep working with the screen off.</string>
+    <string name="ob_bg_declined">Not allowed. You can change this later in Settings.</string>
+
+    <string name="ob_ready_title">You\'re all set</string>
+    <string name="ob_ready_text">To call: both open MeshLive, stay within about 20 m, and tap them in Calls.</string>
+</resources>
