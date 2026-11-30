@@ -597,4 +597,5 @@
     <!-- The call's transient line when its media moves between carriers (UI audit 2026-11-10, UI-04). -->
     <string name="call_now_on_wifi">Đang dùng Wi-Fi</string>
     <string name="call_back_on_bluetooth">Đã chuyển về Bluetooth</string>
+    <string name="report_tell_meshlive">Tell Téo Studio</string>
 </resources>

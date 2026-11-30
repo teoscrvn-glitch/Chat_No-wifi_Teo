@@ -1242,4 +1242,5 @@
     <string name="ob_bg_declined">Chưa được cho phép. Bạn có thể thay đổi sau trong Cài đặt.</string>
     <string name="ob_ready_title">Bạn đã sẵn sàng</string>
     <string name="ob_ready_text">Để gọi: cả hai cùng mở Téo Studio, đứng cách nhau khoảng 20 m và chạm vào nhau trong mục Cuộc gọi.</string>
+    <string name="report_tell_meshlive">Báo cho Téo Studio</string>
 </resources>
