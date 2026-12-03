@@ -36,7 +36,7 @@ jobs:
           sdkmanager "platform-tools" "platforms;android-36" "ndk;28.2.13676358" "cmake;3.22.1"
 
       - name: Cài Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
